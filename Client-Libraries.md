@@ -9,6 +9,7 @@ Name | Author | Language
 [Amazon S3 API for SeaweedFS](https://github.com/tgulacsi/s3weed) | Tamás Gulácsi |  Go
 [File store upload test](https://github.com/tgulacsi/filestore-upload-test) | Tamás Gulácsi | Go
 [Java SeaweedFS client](https://github.com/zenria/Weed-FS-Java-Client) | Zenria | Java
+[SeaweedFS Client](https://github.com/lokra-platform/seaweedfs-client) | Lokra Studio | Java
 [Python-weed](https://github.com/darkdarkfruit/python-weed) | Darkdarkfruit | Python
 [Pyweed](https://github.com/utek/pyweed) | Utek | Python
 [Camlistore blobserver Storage](https://github.com/tgulacsi/camli-weed) | Tamás Gulácsi | Go
