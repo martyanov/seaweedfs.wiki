@@ -19,6 +19,7 @@ Name | Author | Language
 [Django-weed](https://github.com/ProstoKSI/django-weed) | ProstoKSI | Python
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
+[java seaweedfs client](https://github.com/lokra-platform/seaweedfs-client) | Chiho Sin |  Java
 
 
 ## Projects using SeaweedFS
