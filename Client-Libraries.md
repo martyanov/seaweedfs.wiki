@@ -20,6 +20,7 @@ Name | Author | Language
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
 [java seaweedfs client](https://github.com/lokra-platform/seaweedfs-client) | Chiho Sin |  Java
+[jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
 
 
 ## Projects using SeaweedFS
