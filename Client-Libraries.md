@@ -26,7 +26,7 @@ Name | Author | Language
 ## Projects using SeaweedFS
 
 - An [Email River Plugin](https://github.com/medcl/elasticsearch-river-email/) for Elasticsearch uses SeaweedFS server to save attachments
-- An [API for talking to Cameras](https://github.com/evercam/evercam-media) for Evercam.io uses SeaweedFS server to save image files
+- A [Cloud CCTV Storage Platform](https://github.com/evercam/evercam-media) for [Evercam.io](https://evercam.io/) uses SeaweedFS server to save image files
 
 ## Websites using SeaweedFS
 
