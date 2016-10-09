@@ -9,7 +9,7 @@ Name | Author | Language
 [Amazon S3 API for SeaweedFS](https://github.com/tgulacsi/s3weed) | Tamás Gulácsi |  Go
 [File store upload test](https://github.com/tgulacsi/filestore-upload-test) | Tamás Gulácsi | Go
 [Java SeaweedFS client](https://github.com/zenria/Weed-FS-Java-Client) | Zenria | Java
-[SeaweedFS Client](https://github.com/lokra-platform/seaweedfs-client) | Lokra Studio | Java
+[SeaweedFS Client](https://github.com/lokra/seaweedfs-client) | Lokra Studio | Java
 [Python-weed](https://github.com/darkdarkfruit/python-weed) | Darkdarkfruit | Python
 [Pyweed](https://github.com/utek/pyweed) | Utek | Python
 [Camlistore blobserver Storage](https://github.com/tgulacsi/camli-weed) | Tamás Gulácsi | Go
@@ -19,7 +19,6 @@ Name | Author | Language
 [Django-weed](https://github.com/ProstoKSI/django-weed) | ProstoKSI | Python
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
-[java seaweedfs client](https://github.com/lokra-platform/seaweedfs-client) | Chiho Sin |  Java
 [jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
 
 
