@@ -2,9 +2,7 @@
 
 ## Installing SeaweedFS
 
-Download a proper version from [SeaweedFS download page][bintray].
-
-[bintray]: https://bintray.com/chrislusf/seaweedfs/seaweedfs
+Download a proper version from https://github.com/chrislusf/seaweedfs/releases.
 
 Decompress the downloaded file. You will only find one executable file, either "weed" on most systems or "weed.exe" on windows.
 
