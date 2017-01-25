@@ -3,7 +3,7 @@
   * [[Benchmarks]]
   * [[FAQ]]
 * API
-  * [[API]]
+  * [[Master API]]
   * [[Client Libraries]]
 * Configuration
   * [[Replication]]
