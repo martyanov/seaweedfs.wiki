@@ -3,7 +3,9 @@
   * [[Benchmarks]]
   * [[FAQ]]
 * API
-  * [[Master API]]
+  * [[Master Server API]]
+  * [[Volume Server API]]
+  * [[Filer Server API]]
   * [[Client Libraries]]
 * Configuration
   * [[Replication]]
