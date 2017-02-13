@@ -24,8 +24,6 @@ If no replication is required, this will be enough. The "mdir" option is to conf
 ./weed master -mdir="."
 ```
 
-If you need replication, you would also set the configuration file. By default it is "/etc/weedfs/weedfs.conf" file. The example can be found in RackDataCenterAwareReplication
-
 ### Set up Weed Volume Server
 
 ```bash

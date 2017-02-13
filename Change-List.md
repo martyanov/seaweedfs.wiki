@@ -79,7 +79,6 @@ Adjust command line options.
   - -peers => -master.peers
   - -mdir => -master.dir
   - -volumeSizeLimitMB => -master.volumeSizeLimitMB
-  - -conf => -master.conf
   - -defaultReplicaPlacement => -master.defaultReplicaPlacement
   - -port => -volume.port
   - -max => -volume.max
@@ -210,8 +209,6 @@ Volume servers can start with a specific data center name.
 weed volume -dir=/tmp/1 -port=8080 -dataCenter=dc1
 weed volume -dir=/tmp/2 -port=8081 -dataCenter=dc2
 ```
-
-Or the master server can determine the data center via volume server's IP address and settings in weed.conf file.
 
 Now when requesting a file key, an optional "dataCenter" parameter can limit the assigned volume to the specific data center. For example, this specif
 

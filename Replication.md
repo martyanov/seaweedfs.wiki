@@ -13,12 +13,16 @@ Basically, the way it works is:
 2. start volume servers as this:
 
    ```bash
-   ./weed volume -port=8081 -dir=/tmp/1 -max=100
-   ./weed volume -port=8082 -dir=/tmp/2 -max=100
-   ./weed volume -port=8083 -dir=/tmp/3 -max=100
+   ./weed volume -port=8081 -dir=/tmp/1 -max=100 -mserver="master_address:9333" -dataCenter=dc1 -rack=rack1
+   ./weed volume -port=8082 -dir=/tmp/2 -max=100 -mserver="master_address:9333" -dataCenter=dc1 -rack=rack1
+   ```
+On another rack,
+   ```bash
+   ./weed volume -port=8081 -dir=/tmp/1 -max=100 -mserver="master_address:9333" -dataCenter=dc1 -rack=rack2
+   ./weed volume -port=8082 -dir=/tmp/2 -max=100 -mserver="master_address:9333" -dataCenter=dc1 -rack=rack2
    ```
 
-Submitting, Reading, Deleting files has the same steps.
+No change to Submitting, Reading, and Deleting files.
 
 ## The meaning of replication type
 
@@ -45,41 +49,8 @@ Column | Meaning
 x,y,z each can be 0, 1, or 2. So there are 9 possible replication types, and can be easily extended. 
 Each replication type will physically create x+y+z+1 copies of volume data files.
 
-Example topology configuration 
-###################################
 
-The SeaweedFS master server tries to read the default topology configuration file are read from /etc/weedfs/weedfs.conf, if it exists. The topology setting to configure data center and racks file format is as this.
-
-```xml
-<Configuration>
-  <Topology>
-    <DataCenter name="dc1">
-      <Rack name="rack1">
-        <Ip>192.168.1.1</Ip>
-      </Rack>
-    </DataCenter>
-    <DataCenter name="dc2">
-      <Rack name="rack1">
-        <Ip>192.168.1.2</Ip>
-      </Rack>
-      <Rack name="rack2">
-        <Ip>192.168.1.3</Ip>
-        <Ip>192.168.1.4</Ip>
-      </Rack>
-    </DataCenter>
-  </Topology>
-</Configuration>
-```
-
-Allocate File Key on specific data center
-Volume servers can start with a specific data center name.
-
-```bash
-weed volume -dir=/tmp/1 -port=8080 -dataCenter=dc1
-weed volume -dir=/tmp/2 -port=8081 -dataCenter=dc2
-```
-
-Or the master server can determine the data center via volume server's IP address and settings in weed.conf file.
+## Allocate File Key on specific data center
 
 Now when requesting a file key, an optional "dataCenter" parameter can limit the assigned volume to the specific data center. For example, this specify
 
