@@ -17,6 +17,7 @@
   * [[Filer Commands and Operations]]
 * Use Cases
   * [[Use Cases]]
+  * [[Actual Users]]
 * Operations
   * [[Data Backup]]
 * Advanced
