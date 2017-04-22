@@ -21,7 +21,7 @@ Name | Author | Language
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
 [jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
-
+[seaweedfs client](https://github.com/TheCageMan/seaweedfs-client) | TheCageMan |  C#
 
 ## Projects using SeaweedFS
 
