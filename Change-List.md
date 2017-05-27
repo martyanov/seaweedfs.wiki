@@ -2,9 +2,11 @@
 
 This file contains list of recent changes, important features, usage changes, data format changes, etc. Do read this if you upgrade.
 
-## v0.70 beta
+## v0.75
+1. Support btree mode, in addition to in-memory/leveldb/boltdb modes, for less memory with customized id.
+
+## v0.70
 1. Add "weed backup" command to backup a volume incrementally.
-2. 
 
 ## v0.69
 
