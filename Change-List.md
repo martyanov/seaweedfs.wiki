@@ -2,7 +2,7 @@
 
 This file contains list of recent changes, important features, usage changes, data format changes, etc. Do read this if you upgrade.
 
-## v0.75
+## v0.76
 1. Support btree mode, in addition to in-memory/leveldb/boltdb modes, for less memory with customized id.
 
 ## v0.70
