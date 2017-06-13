@@ -8,4 +8,4 @@ Add your name here if your company is using SeaweedFS.
 
 * ![techbay](http://www.qualebs.com/techbay/img/techbaylogo.png)
 
-* ![SANMS](http://imgur.com/a/Q79JJ)
+* ![SANMS](https://i.imgur.com/JNyx3CC_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
