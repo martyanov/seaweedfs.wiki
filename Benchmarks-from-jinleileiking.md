@@ -5,7 +5,7 @@ env:
     * RAID bus controller: LSI Logic / Symbios Logic MegaRAID SAS 2208 [Thunderbolt] (rev 05)
     * 128G mem
 * run benchmark from 1pc ( I have not got the 4)
-* cmd`weed benchmark -server 10.64.7.106:9666 -size 1000000 -n 10000`
+* cmd`weed benchmark -server 10.64.7.106:9666 -size 1000000 -n 10000`  rep:000
 
 write
 ```
