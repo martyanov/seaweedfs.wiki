@@ -1,6 +1,7 @@
 * Getting Started
   * [[Getting Started]]
   * [[Benchmarks]]
+  * [[Benchmarks from jinleileiking]]
   * [[FAQ]]
 * API
   * [[Master Server API]]
