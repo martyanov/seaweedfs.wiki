@@ -13,7 +13,7 @@ env:
 
 
 
-#  ./weed benchmark -server 10.4.23.115:9666  -n 10000 -size 1000000 -c 10
+#  `./weed benchmark -server 10.4.23.115:9666  -n 10000 -size 1000000 -c 100`
 
 Concurrency Level:      100
 Time taken for tests:   6.808 seconds
