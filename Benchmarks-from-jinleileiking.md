@@ -1,6 +1,6 @@
 env:
 
-* 3 pc 24core
+* 3 pc E5_2630@2.30GHz * 2
     * DELL_SAS2.5_600G * 2
 * run benchmark from 1pc ( I have not got the 4)
 * cmd`weed benchmark -server 10.64.7.106:9666 -size 1000000 -n 10000`
