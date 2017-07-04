@@ -15,6 +15,7 @@ env:
 
 #  `./weed benchmark -server 10.4.23.115:9666  -n 10000 -size 1000000 -c 100`
 
+```
 Concurrency Level:      100
 Time taken for tests:   6.808 seconds
 Complete requests:      10000
@@ -37,7 +38,7 @@ Percentage of the requests served within a certain time (ms)
    98%    286.5 ms
    99%    345.1 ms
   100%    730.1 ms
-
+```
 
  
 # ./weed benchmark -server 10.4.23.115:9666  -n 10000 -size 1000000
