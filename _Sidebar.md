@@ -20,6 +20,7 @@
   * [[Actual Users]]
 * Operations
   * [[Data Backup]]
+  * [[Deployment to Kubernetes and Minikube]]
 * Advanced
   * [[Large File Handling]]
   * [[Optimization]]
