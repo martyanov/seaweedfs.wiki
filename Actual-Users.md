@@ -9,3 +9,5 @@ Add your name here if your company is using SeaweedFS.
 * ![techbay](http://www.qualebs.com/techbay/img/techbaylogo.png)
 
 * ![SANMS](https://i.imgur.com/JNyx3CC_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
+
+* 京东登月平台 (http://geek.csdn.net/news/detail/228285)
