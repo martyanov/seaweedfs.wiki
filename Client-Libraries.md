@@ -22,6 +22,7 @@ Name | Author | Language
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
 [jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
 [seaweedfs client](https://github.com/TheCageMan/seaweedfs-client) | TheCageMan |  C#
+[goseaweedfs](https://github.com/linxGnu/goseaweedfs) | linxGnu |  Go
 
 ## Projects using SeaweedFS
 
