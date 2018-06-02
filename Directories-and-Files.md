@@ -28,10 +28,10 @@ curl -F "filename=@Makefile" "http://localhost:8888/path/to/sources/new_name"
 curl "http://localhost:8888/path/to/sources/new_name"
 
 # list sub folders and files
-curl "http://localhost:8888/path/to/sources/?pretty=y"
+visit "http://localhost:8888/path/to/sources/"
 
 # if lots of files under this folder, here is a way to efficiently paginate through all of them
-curl "http://localhost:8888/path/to/sources/?lastFileName=abc.txt&limit=50&pretty=y"
+visit "http://localhost:8888/path/to/sources/?lastFileName=abc.txt&limit=50"
 ```
 
 ### Design
@@ -42,59 +42,30 @@ SeaweedFS wants to make as small number of disk access as possible, yet still be
 
 We can take the following steps to map a full file path to the actual data block:
 
-1. file_parent_directory => directory_id
-2. directory_id+fileName => file_id
-3. file_id => data_block
-
-Because default SeaweedFS only provides file_id=>data_block mapping, only the first 2 steps need to be implemented.
-
-There are several data features I noticed:
-
-1. the number of directories usually is small, or very small
-2. the number of files can be small, medium, large, or very large
-
-This leads to a novel (as far as I know now) approach to organize the meta data for the directories and files separately.
-
-A "weed filer" server is to provide these two missing parent_directory=>directory_id, and directory_id+filename=>file_id mappings, completing the "common" file storage interface.
-
-#### Assumptions
-
-I believe these are reasonable assumptions:
-
-1. The number of directories are smaller than the number of files by one or more magnitudes.
-2. Very likely for big systems, the number of files under one particular directory can be very high, ideally unlimited, far exceeding the number of directories.
-3. Directory meta data is accessed very often.
-
-#### Data Structure
-
-This assumed differences between directories and files lead to the design that the metadata for directories and files should have different data structure.
-
-1. Store directories in memory
-    1. all of directories hopefully all be in memory
-    2. efficient to move/rename/list_directories
-2. Store files in a sorted string table in <dir_id/filename, file_id> format
-    1. efficient to list_files, just simple iterator
-    2. efficient to locate files, binary search
+1. (file_parent_directory, fileName) => meta data of attributes and a list of file_id. Implemented by "weed filer" server.
+2. file_id => data_block. Implemented by default SeaweedFS master and volume servers.
 
 #### Complexity
 
-For one file retrieval, if the parent directory includes n folders, then it will take n steps to navigate from root to the file folder. However, this O(n) step is all in memory. So in practice, it will be very fast.
+For one file retrieval, the (file_parent_directory, fileName)=>meta data lookup will be O(logN) for LSM tree or Btree implementations, where N is number of existing entries, or O(1) for Redis.
 
-For one file retrieval, the dir_id+filename=>file_id lookup will be O(logN) using LevelDB, a log-structured-merge (LSM) tree implementation. The complexity is the same as B-Tree.
+For file listing under a particular directory, the listing is just a simple scan for LSM tree or Btree, or O(1) for Redis.
 
-For file listing under a particular directory, the listing in LevelDB is just a simple scan, since the record in LevelDB is already sorted. For B-Tree, this may involves multiple disk seeks to jump through.
+For adding one file, the parent directories will be recursively created if not exists. And then the file entry will be created.
 
-For directory renaming, it's just trivially change the name or parent of the directory. Since the directory_id stays the same, there are no change to files metadata.
+### Comparing Storage Options
 
-For file renaming, it's just trivially delete and then add a row in leveldb.
+Here is a comparison of different filer store options.
 
-### Details
+1. "memory" : only for testing/example purpose.
+2. "leveldb": simple, single machine, fast, scalable, but no failover.
+3. "mysql"/"postgres": robust and common, fast enough for most cases, scalable.
+4. "cassandra": robust and common, fast, scalable.
+5. "redis": very fast, scalable with clustering, need to enable persistent storage, file listing is limited as one directory's sub file names are stored in one set of a key.
 
-In the current first version, the path_to_file=>file_id mapping is stored with an efficient embedded leveldb. Being embedded, it runs on single machine. So it's not linearly scalable yet. However, it can handle LOTS AND LOTS of files on SeaweedFS on other master/volume servers.
+### Extending Storage Options
 
-Switching from the embedded leveldb to an external distributed database is very feasible. Your contribution is welcome!
-
-The in-memory directory structure can improve on memory efficiency. Current simple map in memory works when the number of directories is less than 1 million, which will use about 500MB memory. But I would expect common use case would have a few, not even more than 100 directories.
+For any new storage option, please check the FilerStore interface. It should be fairly straight forward to implement. Welcome to contribute back.
 
 ### Use Cases
 
@@ -111,14 +82,12 @@ This uses bazil.org/fuse, which enables writing FUSE file systems on Linux and O
 weed mount -filer=localhost:8888 -dir=/some/existing/dir
 ```
 
-Now you can browse/delete directories and files, and read file as in local file system. For efficiency, only no more than 100 sub directories and files under the same directory will be listed. To unmount, just shut it down.
+Now you can browse/delete directories and files, read and write file as in local file system. For efficiency, only no more than 1000 sub directories and files under the same directory will be listed. To unmount, just shut it down.
 
-### Future
+### Filer Scalability
 
-Later, FUSE or HCFS plugins will be created, to really integrate SeaweedFS to existing systems.
+Filer has two use case.
 
-### Helps Wanted
+When filer is used directly to upload and download files, in addition to file meta data, the filer also need to process the file content during read and write. So it's a good idea to add multiple filer servers. Having an nginx server in front of the filer servers to load balance the requests would be a good idea.
 
-This is a big step towards more interesting SeaweedFS usage and integration with existing systems.
-
-Help on FUSE is needed.
+When filer is used to support "weed mount", the filer only provides file meta data retrieval. The actual file content are read and write directly between "weed mount" and "weed volume" servers. So the filer is limited only by the filer storage capability.

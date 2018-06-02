@@ -2,7 +2,7 @@ This page aims to consolidate the pages on the [[single-node filer|Directories a
 
 ## Background
 
-SeaweedFS comes with a lightweight "filer" server, which provides a RESTful wrapper around SeaweedFS's arbitrary blob API, mapping content to a traditional file directory of paths.
+SeaweedFS comes with a lightweight "filer" server, which provides a RESTful wrapper around SeaweedFS's blob API, mapping content to a traditional file directory of paths. The files in filer can also be mounted to Linux or Mac with FUSE support.
 
 ## Backends
 
@@ -28,33 +28,53 @@ While the table name and field structure must match what is written here, you ar
 if there are at least 3 Cassandra servers.
 
 ```cql
-create keyspace seaweed WITH replication = {
+create keyspace seaweedfs WITH replication = {
   'class':'SimpleStrategy',
   'replication_factor':1
 };
 
-use seaweed;
+use seaweedfs;
 
-CREATE TABLE seaweed_files (
-   path varchar,
-   fids list<varchar>,
-   PRIMARY KEY (path)
-);
+ CREATE TABLE filemeta (
+    directory varchar,
+    name varchar,
+    meta blob,
+    PRIMARY KEY (directory, name)
+ ) WITH CLUSTERING ORDER BY (name ASC);
+```
+
+## Create a filer.toml file
+
+Please create a filer.toml file in current directory, or ""$HOME/.seaweedfs/", or ""/etc/seaweedfs/".
+
+Just run "weed filer -h" to see an up-to-date example. Here is one simpler copy. Remember to set enabled=true to pick one option.
+
+```
+[leveldb]
+enabled = false
+dir = "."					# directory to store level db files
+
+[cassandra]
+enabled = false
+keyspace="seaweedfs"
+hosts=[
+	"localhost:9042",
+]
+
+[redis]
+enabled = true
+address  = "localhost:6379"
+password = ""
+db = 0
+
 ```
 
 ## Starting the Filer
 
-To start the filer, after you have started the master and volume servers (with `weed server`, or `weed master` and `weed volume` respectively), you can start a filer server with `weed filer`, providing backing store location options to use the Redis or Cassandra backends:
+To start the filer, after you have started the master and volume servers (with `weed server`, or `weed master` and `weed volume` respectively), you can start a filer server with `weed filer`:
 
 ```bash
-# to use the default LevelDB backend:
 weed filer
-
-# to use the Redis backend:
-weed filer -redis.server=localhost:6379
-
-# to use the Cassandra backend:
-weed filer -cassandra.server=localhost
 ```
 
 Alternatively, to start all servers in one shot, you can start a filer server alongside a master server and volume server with the `-filer` option to `weed server`:
@@ -88,4 +108,19 @@ curl "http://localhost:8888/path/to/sources/?pretty=y"
 curl "http://localhost:8888/path/to/sources/?lastFileName=abc.txt&limit=50&pretty=y"
 ```
 
-The Redis and Cassandra backends are currently implemented as ["flat namespace" stores](https://github.com/chrislusf/seaweedfs/blob/master/weed/filer/flat_namespace/flat_namespace_filer.go), so filers using them may not perform directory listings at this time.
+## Mount the filer
+
+On Mac, you would need to install [FUSE for macOS](https://osxfuse.github.io/)
+
+```
+weed mount -dir some_directory
+```
+
+
+## Upgrading from previous Filer storage
+Upgrading is complicated since the storage format is very different.
+
+Here are the basic steps:
+1. Export all files from existing storage, including the full path, and fileId.
+2. For each fileId, find out the size, mime type.
+3. Register the file in the new filer, via SeaweedFiler CreateEntry() gRpc API. See [Filer Commands and Operations]

@@ -19,25 +19,14 @@ Copy ./weed/command/compact.go => http://localhost:8888/github/./weed/command/co
 ...
 ```
 
-The above `weed copy` command is very efficient. It will contact the master server for a fileId, and submit the file content to volume servers, then just register the (path, fileId) pair on filer. Also, the file copying will also split large files into trunks automatically.
+The above `weed copy` command is very efficient. It will contact the master server for a fileId, and submit the file content to volume servers, then just create the entry on filer. Also, the file copying will also split large files into trunks automatically.
 
 This put very little loads on filer and the master server. Data is only transmitted between the local machine and the volume server.
 
 ## Register a file on Filer
 
-As mentioned above, the (path, fileId) can be registered on filer with this http operation.
+As mentioned above, the (path, fileId, fileSize) can be registered on filer with this gRpc call.
 
-```
+    filer_pb.SeaweedFilerClient.CreateEntry()
 
-curl --data "path=/path/to/your/file&fildId=3,01637037d6" http://localhost:8888/admin/register
-
-```
-
-## Move a Folder
-
-Moving a folder is a very lightweight operation for embedded filer. Not implemented for flat namespace filer implementation since it is not efficient.
-
-```
-curl --data "from=/path/to/your/fileOrDir&to=/path/to/new/folder/" http://localhost:8888/admin/mv
-curl --data "from=/path/to/your/fileOrDir&to=/path/to/new/file"    http://localhost:8888/admin/mv
-```
+The code example can be found in filer_copy.go file.

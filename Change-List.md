@@ -2,6 +2,25 @@
 
 This file contains list of recent changes, important features, usage changes, data format changes, etc. Do read this if you upgrade.
 
+## v0.90
+The changes are mostly for a new filer implementation.
+1. much simpler to implement for different storage
+2. added with more meta data on files and directories
+3. added directory listing in both Cassandra and Redis
+4. “weed mount” can work both read and write, with local caching, chunking
+5. improved file listing web UI
+
+Filer breaking changes:
+1. the filer storage will not be compatible with old filer store.
+2. configuration is moved to a "filer.toml" file under current directory, or "$HOME/.seaweedfs/", or "/etc/seaweedfs/" folder.
+
+Other:
+1. "weed filer" and "weed volume" need to specifiy a complete list of masters in multi-master setup.
+2. fix bugs copying 0 byte files.
+
+This is a breaking change and content in old filer is not compatible. A separate "filer1_maintenance_branch" is created.
+Migrating data is possible, but difficult since exporting old data is different for different storage options.
+
 ## v0.76
 1. Support btree mode, in addition to in-memory/leveldb/boltdb modes, for less memory with customized id.
 
