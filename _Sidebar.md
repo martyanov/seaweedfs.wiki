@@ -20,8 +20,11 @@
   * [[Actual Users]]
 * Operations
   * [[Data Backup]]
+  * [[Deployment to Kubernetes and Minikube]]
 * Advanced
   * [[Large File Handling]]
   * [[Optimization]]
+* Misc Scripts
+  * [[export volume info]]
 * Change List
   * [[Change List]]
