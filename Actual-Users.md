@@ -6,7 +6,7 @@ Add your name here if your company is using SeaweedFS.
 
 * ![evercam.io](https://evercam.io/wp-content/uploads/2016/07/logo.png)
 
-* ![techbay](http://www.qualebs.com/techbay/img/techbaylogo.png)
+* ![techbay](http://www.qualebs.com/techbay/img/techbay_badge.png)
 
 * ![SANMS](https://i.imgur.com/JNyx3CC_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
 
