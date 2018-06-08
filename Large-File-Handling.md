@@ -49,3 +49,8 @@ The steps to append a large file:
 
 ## Notes
 There are no particular limit in terms of chunk file size. Each chunk size does not need to be the same, even in the same file. The rule of thumb is to just being able to keep the whole chunk file in memory, and not to have too many small chunk files.
+
+## weed filer and weed mount
+The filer server and the FUSE implementation that uses filer server are automatically chunking large files into smaller chunks.
+
+The list of chunks are stored in filer storage, and managed by filer or weed mount client.
