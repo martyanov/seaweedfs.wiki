@@ -17,21 +17,19 @@ weed server -master.port=9335 -dir=./3 -volume.port=8082 \
   -master.peers=localhost:9333,localhost:9334,localhost:9335
 ```
 
-Or, you can use this "-peers" settings to add master servers one by one.
-
-```bash
-> weed server -master.port=9333 -dir=./1 -volume.port=8080
-> weed server -master.port=9334 -dir=./2 -volume.port=8081 -master.peers=localhost:9333
-> weed server -master.port=9335 -dir=./3 -volume.port=8082 -master.peers=localhost:9334
-```
-
 ## How it works
 
-The master servers are coordinated by Raft protocol, to elect a leader. The leader took over all the work to manage volumes, assign file ids. All other master servers just simply forward requests to the leader.
+The master servers are coordinated by Raft protocol, to elect a leader. The leader takes over all the work to manage volumes, assign file ids. All other master servers just simply forward requests to the leader.
 
 If the leader dies, another leader will be elected. And all the volume servers will send their heartbeat together with their volumes information to the new leader. The new leader will take the full responsibility.
 
 During the transition, there could be moments where the new leader has partial information about all volume servers. This just means those yet-to-heartbeat volume servers will not be writable temporarily.
+
+
+## Master Identifier
+
+When specifying the peers, the peers are identified by the hostname or IP, and port.
+The hostname or IP should be consistent with the value from "-ip" option when starting the master.
 
 ## Startup multiple master servers
 
@@ -40,15 +38,13 @@ Now let's start the master and volume servers separately, the usual way.
 Usually you would start several (3 or 5) master servers, then start the volume servers:
 
 ```bash
-weed master -port=9333 -mdir=./1
-weed master -port=9334 -mdir=./2 -peers=localhost:9333
-weed master -port=9335 -mdir=./3 -peers=localhost:9334
+weed master -port=9333 -mdir=./1 -peers=localhost:9333,localhost:9334,localhost:9335
+weed master -port=9334 -mdir=./2 -peers=localhost:9333,localhost:9334,localhost:9335
+weed master -port=9335 -mdir=./3 -peers=localhost:9333,localhost:9334,localhost:9335
 # now start the volume servers, specifying any one of the master server
-weed volume -dir=./1 -port=8080
-weed volume -dir=./2 -port=8081 -mserver=localhost:9334
-weed volume -dir=./3 -port=8082 -mserver=localhost:9335
+weed volume -dir=./1 -port=8080 -mserver=localhost:9333,localhost:9334,localhost:9335
+weed volume -dir=./2 -port=8081 -mserver=localhost:9333,localhost:9334,localhost:9335
+weed volume -dir=./3 -port=8082 -mserver=localhost:9333,localhost:9334,localhost:9335
 ```
 
 These 6 commands will actually functioning the same as the previous 3 commands from the cheatsheet.
-
-Even though we only specified one peer in "-peers" option to bootstrap, the master server will get to know all the other master servers in the cluster, and store these information in the local directory.

@@ -9,6 +9,8 @@ The changes are mostly for a new filer implementation.
 3. added directory listing in both Cassandra and Redis
 4. “weed mount” can work both read and write, with local caching, chunking
 5. improved file listing web UI
+6. in multi-master mode, starting master needs to specify full list of peers
+7. in multi-master mode, starting filer or volume server needs to specify the full master list
 
 Filer breaking changes:
 1. the filer storage will not be compatible with old filer store.
