@@ -16,6 +16,7 @@
   * [[Distributed Filer]]
   * [[Filer Commands and Operations]]
   * [[Mount]]
+  * [[Customize Filer Store]]
 * Use Cases
   * [[Use Cases]]
   * [[Actual Users]]
