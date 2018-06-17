@@ -23,12 +23,12 @@ create keyspace seaweed WITH replication = {
 
 use seaweed;
 
- CREATE TABLE filemeta (
-    directory varchar,
-    name varchar,
-    meta blob,
-    PRIMARY KEY (directory, name)
- ) WITH CLUSTERING ORDER BY (name ASC);
+CREATE TABLE filemeta (
+  directory varchar,
+  name varchar,
+  meta blob,
+  PRIMARY KEY (directory, name)
+) WITH CLUSTERING ORDER BY (name ASC);
 
 ```
 
