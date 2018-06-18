@@ -13,7 +13,7 @@
   * [[Failover Master Server]]
 * Filer
   * [[Directories and Files]]
-  * [[Distributed Filer]]
+    * [[Filer Cassandra Setup]]
   * [[Filer Commands and Operations]]
   * [[Mount]]
   * [[Customize Filer Store]]

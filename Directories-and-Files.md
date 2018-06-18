@@ -6,6 +6,14 @@ When talking about file systems, many people would assume directories, list file
 
 First, run ```weed filer -h``` to see an example ```filer.toml``` file. Copy it out and read it, create the data store if needed.
 
+The simplest filer.toml can be:
+```
+```
+[leveldb]
+enabled = true
+dir = "."					# directory to store level db files
+```
+
 Two ways to start a weed filer
 
 ```bash
@@ -53,10 +61,14 @@ For reads:
 1. Client Read File Metadata => Weed Filer => Weed Filer database (LevelDB, Cassandra, Redis, Mysql, Postgres, etc)
 2. Client Read File Chunks => Weed Volume Servers
 
+![](FilerRead.png)
+
 For writes:
 1. Client stream files to Filer
 2. Filer uploads data to Weed Volume Servers, and break the large files into chunks.
 3. Filer writes the metadata and chunk information into Filer database.
+
+## Filer Store
 
 #### Complexity
 
@@ -72,13 +84,16 @@ For directory renaming, it will be O(N) operations, with N as the number of file
 
 ### Comparing Storage Options
 
-Here is a comparison of different filer store options.
+The Filer Store persists all file metadata and directory information.
 
-1. "memory" : only for testing/example purpose.
-2. "leveldb": simple, single machine, fast, scalable, but no failover.
-3. "mysql"/"postgres": robust and well-understood, fast enough for most cases, scalable.
-4. "cassandra": robust and well-understood, fast, scalable.
-5. "redis": very fast, scalable with clustering, need to enable persistent storage, file listing is limited because one directory's sub file names are stored in one key~value entry.
+| Filer Store Name | Lookup | number of entries in a folder | Scalability | Note |
+| ---------------- | -- | -- | -- | -- |
+| memory       | O(1)   | limited by memory | Local, Fast                | for testing only, no persistent storage |
+| LevelDB      | O(logN)| unlimited | Local, Very Fast               | Default, fairly scalable |
+| Redis        | O(1)   | limited   | Local or Distributed, Fastest  | one directory's sub file names are stored in one key~value entry |
+| Cassandra    | O(logN)| unlimited | Local or Distributed, Very Fast|                   |
+| MySql        | O(logN)| unlimited | Local or Distributed, Fast     | Easy to manage, export |
+| PostGres     | O(logN)| unlimited | Local or Distributed, Fast     | Easy to manage, export |
 
 ### Extending Storage Options
 
@@ -97,3 +112,13 @@ Filer has two use cases.
 When filer is used directly to upload and download files, in addition to file meta data, the filer also need to process the file content during read and write. So it's a good idea to add multiple filer servers. Having an nginx server in front of the filer servers to load balance the requests would be a good idea.
 
 When filer is used to support "weed mount", the filer only provides file meta data retrieval. The actual file content are read and write directly between "weed mount" and "weed volume" servers. So the filer is limited only by the filer storage capability.
+
+
+
+## Upgrading from previous Filer storage
+Upgrading is complicated since the storage format is very different.
+
+Here are the basic steps:
+1. Export all files from existing storage, including the full path, and fileId.
+2. For each fileId, find out the size, mime type.
+3. Register the file in the new filer, via SeaweedFiler CreateEntry() gRpc API. See [[Filer Commands and Operations]]
