@@ -8,7 +8,6 @@ First, run ```weed filer -h``` to see an example ```filer.toml``` file. Copy it 
 
 The simplest filer.toml can be:
 ```
-```
 [leveldb]
 enabled = true
 dir = "."					# directory to store level db files
