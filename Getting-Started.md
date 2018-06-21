@@ -12,7 +12,7 @@ Put the file "weed" to all related computers, in any folder you want. Use
 ./weed -h # to check available options
 ```
 
-### Set up Weed Master
+### Set up Weed Master个 
 
 ```bash
 ./weed master -h # to check available options
