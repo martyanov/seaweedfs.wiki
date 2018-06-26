@@ -19,6 +19,7 @@ Filer breaking changes:
 Other:
 1. "weed filer" and "weed volume" need to specifiy a complete list of masters in multi-master setup.
 2. fix bugs copying 0 byte files.
+3. fix error when deletion happens during volume compaction.
 
 This is a breaking change and content in old filer is not compatible. A separate "filer1_maintenance_branch" is created.
 Migrating data is possible, but difficult since exporting old data is different for different storage options.
