@@ -23,6 +23,11 @@ Other:
 This is a breaking change and content in old filer is not compatible. A separate "filer1_maintenance_branch" is created.
 Migrating data is possible, but difficult since exporting old data is different for different storage options.
 
+#### upgrade from 0.76 to 0.90
+* For multi-master setup, the "weed master -peers" option needs to be a complete list during startup. Same for "weed volume -mserver" option and "weed filer -master" option.
+* If using filer, see "weed filer -h" and
+see https://github.com/chrislusf/seaweedfs/wiki/Directories-and-Files#upgrading-from-previous-filer-storage
+
 ## v0.76
 1. Support btree mode, in addition to in-memory/leveldb/boltdb modes, for less memory with customized id.
 
