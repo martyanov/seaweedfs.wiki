@@ -4,10 +4,14 @@ This uses bazil.org/fuse, which enables writing FUSE file systems on Linux and O
 
 ```bash
 # assuming you already started weed master, weed volume and filer
-weed mount -filer=localhost:8888 -dir=/some/existing/dir
+weed mount -filer=localhost:8888 -dir=/some/existing/dir -filer.path=/one/remote/folder
+weed mount -filer=localhost:8888 -dir=/some/existing/dir -filer.path=/
+# example: mount one collection and a folder to a local directory
+weed mount -filer=localhost:8888 -dir=~/folder_on_seaweedfs -filer.path=/home/chris -collection=chris
 ```
 
-Now you can browse/delete directories and files, read and write file as in local file system. For efficiency, only no more than 1000 sub directories and files under the same directory will be listed. To unmount, just shut it down.
+Now you can operate the SeaweedFS files, browsing or modifying directories and files, in local file system. 
+To unmount, just shut it down the "weed mount".
 
 ### Weed Mount Architecture
 
