@@ -31,3 +31,13 @@ Currently, the following APIs are supported.
 		apiRouter.Methods("GET").Path("/").HandlerFunc(s3a.ListBucketsHandler)
 
 ```
+
+TODO:
+* Add support to upload by multi partial uploads.
+* Copy
+
+Not planned:
+* ACL
+* Policy
+
+The major difference with Amazon S3 is that the permission and access control are not implemented yet.
