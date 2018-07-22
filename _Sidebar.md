@@ -16,6 +16,7 @@
     * [[Filer Cassandra Setup]]
   * [[Filer Commands and Operations]]
   * [[Mount]]
+  * [[Amazon S3 API]]
   * [[Customize Filer Store]]
 * Use Cases
   * [[Use Cases]]
