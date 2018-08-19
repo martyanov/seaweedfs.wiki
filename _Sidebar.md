@@ -12,6 +12,7 @@
   * [[Store file with a Time To Live]]
   * [[Failover Master Server]]
 * Filer
+  * [[Filer Setup]]
   * [[Directories and Files]]
     * [[Filer Cassandra Setup]]
   * [[Filer Commands and Operations]]
