@@ -70,6 +70,13 @@ curl "http://localhost:9333/vol/grow?ttl=5d&count=4"
 
 This generates 4 empty volumes.
 
+### Delete Collection
+
+```bash
+# delete a collection
+curl "http://localhost:9333/col/delete?collection=benchmark&pretty=y"
+```
+
 ### Check System Status
 
 ```bash
