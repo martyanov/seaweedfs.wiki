@@ -18,6 +18,7 @@
   * [[Filer Commands and Operations]]
   * [[Mount]]
   * [[Amazon S3 API]]
+  * [[Async Cross Data Center Replication]]
   * [[Customize Filer Store]]
 * Use Cases
   * [[Use Cases]]
