@@ -1,4 +1,4 @@
-To be compatible with Amazon S3 API, a separate "weed s3" command is provided.
+To be compatible with Amazon S3 API, a separate "weed s3" command is provided. This provides much faster access when reading or writing files, compared to operating files on the cloud.
 
 "weed s3" will start a stateless gateway server to bridge the Amazon S3 API to SeaweedFS Filer.
 
