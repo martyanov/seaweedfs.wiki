@@ -21,6 +21,7 @@
   * [[Customize Filer Store]]
 * Async Replication
   * [[Async Replication to another Filer]]
+  * [[Backup to Cloud]]
 * Use Cases
   * [[Use Cases]]
   * [[Actual Users]]
