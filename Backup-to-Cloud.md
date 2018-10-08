@@ -5,6 +5,10 @@ So you have the benefit of:
 * Extremely fast access to local SeaweedFS Filer
 * Near-Real-Time Backup to Amazon S3 with zero-cost upload network traffic.
 
+# Architecture
+
+![](FilerAsyncBackupToCloud.png)
+
 # Configuration
 * Configure notification. use "`weed scaffold -config=filer`" to see the notification section.
 
