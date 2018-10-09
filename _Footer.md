@@ -1,3 +1,2 @@
-* https://www.jimuyida.com
 
 
