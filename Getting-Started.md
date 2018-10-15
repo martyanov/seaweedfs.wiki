@@ -78,7 +78,7 @@ Use with docker is easy as run locally, you can pass all args like above. But yo
 docker run -p 9333:9333 --name master chrislusf/seaweedfs master
 ```
 ```
-docker run -p 8080:8080 --name volume --link master chrislusf/seaweedfs volume -max=5 -mserver="master:9333" -port=8080
+docker run -p 8080:8080 -p 18080:18080 --name volume --link master chrislusf/seaweedfs volume -max=5 -mserver="master:9333" -port=8080
 ```
 #### With Compose ####
 But with Compose it's easiest.
@@ -145,10 +145,10 @@ To gain persistency you can use docker volumes.
 
 ```bash
 # start our weed server daemonized
-docker run --name weed -d -p 9333:9333 -p 8080:8080 \
+docker run --name weed -d -p 9333:9333 -p 8080:8080 -p 8080:8080 \
   -v /opt/weedfs/data:/data chrislusf/seaweedfs server -dir="/data" \ 
   -publicIp="$(curl -s cydev.ru/ip)"
 ```
 
-Now our SeaweedFS server will be persistent and accessible by localhost:9333 and :8080 on host machine.
+Now our SeaweedFS server will be persistent and accessible by localhost:9333, :8080 and :18080 on host machine.
 Dont forget to specify "-publicIp" for correct connectivity.

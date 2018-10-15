@@ -104,6 +104,7 @@ spec:
         args: ["-log_dir", "/var/containerdata/logs", "volume", "-port", "8080", "-mserver", "haystackservice:9333", "-dir", "/var/containerdata/haystack/volume", "-ip", "haystackservice"]
         ports:
         - containerPort: 8080
+        - containerPort: 18080
         volumeMounts:
         - mountPath: /var/containerdata
           name: vlm
@@ -132,6 +133,10 @@ spec:
     protocol: TCP
     port: 8080
     nodePort: 30070
+  - name: vgport
+    protocol: TCP
+    port: 18080
+    nodePort: 30071
   type: NodePort
 ```
 
