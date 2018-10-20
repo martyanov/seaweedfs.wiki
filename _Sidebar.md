@@ -19,7 +19,7 @@
   * [[Mount]]
   * [[Amazon S3 API]]
   * [[Migrate to Filer Store]]
-  * [[Customize Filer Store]]
+  * [[Add New Filer Store|Customize Filer Store]]
 * Async Replication
   * [[Async Replication to another Filer]]
   * [[Backup to Cloud]]
