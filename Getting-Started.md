@@ -145,7 +145,7 @@ To gain persistency you can use docker volumes.
 
 ```bash
 # start our weed server daemonized
-docker run --name weed -d -p 9333:9333 -p 8080:8080 -p 8080:8080 \
+docker run --name weed -d -p 9333:9333 -p 8080:8080 -p 18080:8080 \
   -v /opt/weedfs/data:/data chrislusf/seaweedfs server -dir="/data" \ 
   -publicIp="$(curl -s cydev.ru/ip)"
 ```
