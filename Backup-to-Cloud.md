@@ -1,4 +1,4 @@
-Cloud storage options, such as Amazon S3, Google Cloud Storage, etc, are ideal for backup purpose.
+Cloud storage options, such as Amazon S3, Google Cloud Storage, Azure, Backblaze B2, etc, are ideal for backup purpose.
 
 For example, for Amazon S3, the upload is free. You only pay for the storage.
 So you have the benefit of:
@@ -7,15 +7,18 @@ So you have the benefit of:
 
 # Architecture
 
+Every file changes in Filer will trigger a notification sent to a message queue.
+A "weed replicate" process will read from the message queue, read the actual file content, and send the update to the cloud sink.
+
+* Message Queue can be: Kafka, AWS SQS, Google Cloud Platform Pub/Sub.
+* Cloud Sink can be: AWS S3, Google Cloud Storage, Microsoft Azure, Backblaze B2.
+
 ![](FilerAsyncBackupToCloud.png)
 
 # Configuration
-* Configure notification. use "`weed scaffold -config=filer`" to see the notification section.
+* Configure notification. use "`weed scaffold -config=notification`" to see the notification section.
 
 ```
-[notification.log]
-enabled = false
-
 [notification.kafka]
 enabled = true
 hosts = [
@@ -34,13 +37,6 @@ topic = "seaweedfs_filer_to_s3"
 enabled = true
 grpcAddress = "localhost:18888"
 directory = "/buckets"    # all files under this directory tree are replicated
-
-[notification.kafka]
-enabled = true
-hosts = [
-  "localhost:9092"
-]
-topic = "seaweedfs_filer_to_s3"
 
 [sink.s3]
 # read credentials doc at https://docs.aws.amazon.com/sdk-for-go/v1/developer-guide/sessions.html
