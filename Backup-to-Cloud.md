@@ -53,3 +53,6 @@ directory = ""                 # destination directory (do not prefix or suffix 
 * Start the Kafka.
 * Start the replication. "`weed filer.replicate`"
 * Start the filer. "`weed filer`"
+
+# Replicate existing files
+See [[Async-Replication-to-another-Filer#replicate-existing-files]]
