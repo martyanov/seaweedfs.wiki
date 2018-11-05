@@ -46,7 +46,7 @@ aws_access_key_id     = ""     # if empty, loads from the shared credentials fil
 aws_secret_access_key = ""     # if empty, loads from the shared credentials file (~/.aws/credentials).
 region = "us-west-1"
 bucket = "your_bucket_name"    # an existing bucket
-directory = ""                 # destination directory (do not prefix or suffix with "/")
+directory = "/"                 # destination directory
 
 ```
 
