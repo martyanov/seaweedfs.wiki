@@ -65,28 +65,29 @@ Threads started!
 
 
 File operations:
-    reads/s:                      120.09
-    writes/s:                     80.06
-    fsyncs/s:                     256.42
+    reads/s:                      142.02
+    writes/s:                     94.68
+    fsyncs/s:                     303.34
 
 Throughput:
-    read, MiB/s:                  1.88
-    written, MiB/s:               1.25
+    read, MiB/s:                  2.22
+    written, MiB/s:               1.48
 
 General statistics:
-    total time:                          300.0059s
-    total number of events:              136849
+    total time:                          300.0182s
+    total number of events:              161896
 
 Latency (ms):
          min:                                    0.01
-         avg:                                    2.19
-         max:                                   49.31
-         95th percentile:                        7.30
-         sum:                               299677.99
+         avg:                                    1.85
+         max:                                  471.88
+         95th percentile:                        6.67
+         sum:                               299682.22
 
 Threads fairness:
-    events (avg/stddev):           136849.0000/0.00
-    execution time (avg/stddev):   299.6780/0.00
+    events (avg/stddev):           161896.0000/0.00
+    execution time (avg/stddev):   299.6822/0.00
+
 
 
 ```
