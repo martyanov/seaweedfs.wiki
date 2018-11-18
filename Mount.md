@@ -38,7 +38,7 @@ For writes:
 $ brew install sysbench
 $ cd /a/mounted/folder
 $ sysbench --test=fileio --file-total-size=1G prepare
-$ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=300 --max-requests=0 --num-threads=1 run
+$ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=60 --max-requests=0 --num-threads=1 run
 WARNING: the --test option is deprecated. You can pass a script name or path on the command line without any options.
 WARNING: --max-time is deprecated, use --time instead
 sysbench 1.0.15 (using bundled LuaJIT 2.1.0-beta2)
@@ -64,43 +64,42 @@ Threads started!
 
 
 File operations:
-    reads/s:                      294.83
-    writes/s:                     196.56
-    fsyncs/s:                     629.32
+    reads/s:                      1224.92
+    writes/s:                     816.61
+    fsyncs/s:                     2614.55
 
 Throughput:
-    read, MiB/s:                  4.61
-    written, MiB/s:               3.07
+    read, MiB/s:                  19.14
+    written, MiB/s:               12.76
 
 General statistics:
-    total time:                          300.0058s
-    total number of events:              336092
+    total time:                          60.0029s
+    total number of events:              279256
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    0.89
-         max:                                   33.51
-         95th percentile:                        4.41
-         sum:                               299423.69
+         avg:                                    0.21
+         max:                                   43.34
+         95th percentile:                        0.80
+         sum:                                59622.71
 
 Threads fairness:
-    events (avg/stddev):           336092.0000/0.00
-    execution time (avg/stddev):   299.4237/0.00
-
-
-```
-
-The above is single-threaded. The following uses 32 threads.
+    events (avg/stddev):           279256.0000/0.00
+    execution time (avg/stddev):   59.6227/0.00
 
 ```
-chris:mm chris$ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=300 --max-requests=0 --num-threads=32 run
+
+The above is single-threaded. The following uses 16 threads.
+
+```
+chris:mm chris$ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=60 --max-requests=0 --num-threads=16 run
 WARNING: the --test option is deprecated. You can pass a script name or path on the command line without any options.
 WARNING: --num-threads is deprecated, use --threads instead
 WARNING: --max-time is deprecated, use --time instead
 sysbench 1.0.15 (using bundled LuaJIT 2.1.0-beta2)
 
 Running the test with following options:
-Number of threads: 32
+Number of threads: 16
 Initializing random number generator from current time
 
 
@@ -120,27 +119,27 @@ Threads started!
 
 
 File operations:
-    reads/s:                      959.38
-    writes/s:                     639.52
-    fsyncs/s:                     2059.85
+    reads/s:                      7027.69
+    writes/s:                     4685.30
+    fsyncs/s:                     15025.95
 
 Throughput:
-    read, MiB/s:                  14.99
-    written, MiB/s:               9.99
+    read, MiB/s:                  109.81
+    written, MiB/s:               73.21
 
 General statistics:
-    total time:                          300.0757s
-    total number of events:              1093810
+    total time:                          60.0122s
+    total number of events:              1602649
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    8.77
-         max:                                  275.38
-         95th percentile:                       41.10
-         sum:                              9597540.56
+         avg:                                    0.60
+         max:                                   68.37
+         95th percentile:                        2.52
+         sum:                               956952.77
 
 Threads fairness:
-    events (avg/stddev):           34181.5625/307.18
-    execution time (avg/stddev):   299.9231/0.01
+    events (avg/stddev):           100165.5625/440.94
+    execution time (avg/stddev):   59.8095/0.00
 
 ```
