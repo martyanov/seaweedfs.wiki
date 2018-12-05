@@ -20,6 +20,7 @@
   * [[Amazon S3 API]]
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
+  * [[Hadoop Compatible File System]]
 * Async Replication
   * [[Async Replication to another Filer]]
   * [[Backup to Cloud]]
