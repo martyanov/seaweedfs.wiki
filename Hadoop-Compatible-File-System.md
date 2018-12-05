@@ -1,5 +1,3 @@
-# Hadoop Compatible File System
-
 # Test SeaweedFS on Hadoop
 
 Suppose you are getting a new Hadoop installation. Here are the minimum steps to get SeaweedFS to run.
