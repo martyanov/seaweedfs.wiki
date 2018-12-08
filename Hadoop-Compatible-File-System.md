@@ -1,6 +1,6 @@
 HDFS is optimized for large files. The scalability of the single HDFS namenode is limited by the number of files. It is hard for HDFS to store lots of small files.
 
-SeaweedFS excels on small files. Now it is possible to enable Hadoop jobs to read from and write to SeaweedFS.
+SeaweedFS excels on small files and has no issue to store large files. Now it is possible to enable Hadoop jobs to read from and write to SeaweedFS.
 
 # Build SeaweedFS Hadoop Client Jar
 ```
