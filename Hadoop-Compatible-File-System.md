@@ -75,6 +75,7 @@ If HBase is used, create a folder and configure the HBase root directory in `etc
 </configuration>
 ```
 
+# Notes
 ## No native shared libraries
 The SeaweedFS hadoop client is a pure java library. There are no native libraries to install if you already have Hadoop running.
 
