@@ -11,8 +11,8 @@ $ mvn package
 $ ls -al target/seaweedfs-hadoop-client-1.0.1.jar
 
 ```
-Or you can download it from MavenCentral
-https://oss.sonatype.org/content/repositories/public/com/github/chrislusf/seaweedfs-hadoop-client/
+Or you can download the latest version from MavenCentral
+https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop-client
 
 https://oss.sonatype.org/content/repositories/public/com/github/chrislusf/seaweedfs-hadoop-client/1.0.1/seaweedfs-hadoop-client-1.0.1.jar
 
