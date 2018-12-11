@@ -121,13 +121,13 @@ If HBase is used, create a folder and configure the HBase root directory in `etc
   setfacl
   setfattr
   truncate
+  createSnapshot
+  deleteSnapshot
+  renameSnapshot
 ```
 
 ## Operations not planned to Support
 ```
-  createSnapshot
-  deleteSnapshot
-  renameSnapshot
   setrep
 ```
 
