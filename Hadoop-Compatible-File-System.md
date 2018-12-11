@@ -124,10 +124,6 @@ If HBase is used, create a folder and configure the HBase root directory in `etc
   createSnapshot
   deleteSnapshot
   renameSnapshot
-```
-
-## Operations not planned to Support
-```
   setrep
 ```
 
