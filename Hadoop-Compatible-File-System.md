@@ -8,7 +8,7 @@ $cd $GOPATH/src/github.com/chrislusf/seaweedfs/other/java/client
 $ mvn install
 $cd $GOPATH/src/github.com/chrislusf/seaweedfs/other/java/hdfs
 $ mvn package
-$ ls -al target/seaweedfs-hadoop-client-x.x.x.jar
+$ ls -al target/seaweedfs-hadoop-client-*.jar
 
 ```
 Or you can download the latest version from MavenCentral
