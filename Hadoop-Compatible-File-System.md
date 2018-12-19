@@ -12,7 +12,8 @@ $ ls -al target/seaweedfs-hadoop-client-*.jar
 
 ```
 Or you can download the latest version from MavenCentral
-https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop-client
+* https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop-client
+* http://central.maven.org/maven2/com/github/chrislusf/seaweedfs-hadoop-client/
 
 # Test SeaweedFS on Hadoop
 
