@@ -18,7 +18,7 @@ mkdir 3 4 5
 ./weed server -dir=./3 -master.port=9333 -volume.port=8083 &
 ./weed volume -dir=./4 -port=8084 &
 ./weed volume -dir=./5 -port=8085 &
-./weed benchmark -server=localhost:9333
+./weed benchmark -master=localhost:9333
 ```
 
 ## What does the test do?
