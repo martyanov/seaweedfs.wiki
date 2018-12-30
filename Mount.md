@@ -78,28 +78,29 @@ Threads started!
 
 
 File operations:
-    reads/s:                      294.83
-    writes/s:                     196.56
-    fsyncs/s:                     629.32
+    reads/s:                      1246.96
+    writes/s:                     831.31
+    fsyncs/s:                     2660.22
 
 Throughput:
-    read, MiB/s:                  4.61
-    written, MiB/s:               3.07
+    read, MiB/s:                  19.48
+    written, MiB/s:               12.99
 
 General statistics:
-    total time:                          300.0058s
-    total number of events:              336092
+    total time:                          300.0036s
+    total number of events:              1421441
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    0.89
-         max:                                   33.51
-         95th percentile:                        4.41
-         sum:                               299423.69
+         avg:                                    0.21
+         max:                                  175.59
+         95th percentile:                        0.84
+         sum:                               298364.02
 
 Threads fairness:
-    events (avg/stddev):           336092.0000/0.00
-    execution time (avg/stddev):   299.4237/0.00
+    events (avg/stddev):           1421441.0000/0.00
+    execution time (avg/stddev):   298.3640/0.00
+
 
 ```
 The above is single-threaded. The following uses 32 threads.
@@ -131,29 +132,28 @@ Threads started!
 
 
 File operations:
-    reads/s:                      4914.00
-    writes/s:                     3276.05
-    fsyncs/s:                     10496.74
+    reads/s:                      7704.72
+    writes/s:                     5136.55
+    fsyncs/s:                     16450.24
 
 Throughput:
-    read, MiB/s:                  76.78
-    written, MiB/s:               51.19
+    read, MiB/s:                  120.39
+    written, MiB/s:               80.26
 
 General statistics:
-    total time:                          300.0264s
-    total number of events:              5602458
+    total time:                          300.0279s
+    total number of events:              8784212
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    1.71
-         max:                                  229.09
-         95th percentile:                        7.30
-         sum:                              9588103.39
+         avg:                                    1.09
+         max:                                  188.01
+         95th percentile:                        5.00
+         sum:                              9582443.42
 
 Threads fairness:
-    events (avg/stddev):           175076.8125/894.73
-    execution time (avg/stddev):   299.6282/0.00
-
+    events (avg/stddev):           274506.6250/1270.81
+    execution time (avg/stddev):   299.4514/0.00
 
 
 ```
