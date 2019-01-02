@@ -19,6 +19,7 @@
   * [[Mount]]
   * [[Amazon S3 API]]
     * [[s3cmd]]
+    * [[restic]]
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
   * [[Hadoop Compatible File System]]
