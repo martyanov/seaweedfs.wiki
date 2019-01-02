@@ -40,6 +40,9 @@ signature_v2 = False
 $ s3cmd mb s3://newbucket
 Bucket 's3://newbucket/' created
 
+$ s3cmd ls s3://
+2019-01-01 01:30  s3://newbucket
+
 $ s3cmd put /etc/passwd s3://newbucket
 WARNING: Module python-magic is not available. Guessing MIME types based on file extensions.
 upload: '/etc/passwd' -> 's3://newbucket/passwd'  [1 of 1]
@@ -59,7 +62,7 @@ upload: 'passwd' -> 's3://newbucket/passwd'  [1 of 1]
 Done. Uploaded 22 bytes in 1.0 seconds, 22.00 B/s.
 
 $ s3cmd ls s3://newbucket/
-2019-01-02 01:32         0   s3://newbucket/passwd
+2019-01-01 01:32         22   s3://newbucket/passwd
 
 $ s3cmd del s3://newbucket/passwd
 delete: 's3://newbucket/passwd'
