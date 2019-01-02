@@ -14,6 +14,7 @@ export AWS_SECRET_ACCESS_KEY=any-access-key
 ```
 # create the bucket
 $ s3cmd mb s3://resticbucket
+
 $ restic -r s3:http://localhost:8333/resticbucket init
 
 $ restic -r s3:http://localhost:8333/resticbucket backup /Users/chris/dev/gopath/bin/
