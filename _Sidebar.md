@@ -18,6 +18,7 @@
   * [[Filer Commands and Operations]]
   * [[Mount]]
   * [[Amazon S3 API]]
+    * [[AWS CLI with SeaweedFS]]
     * [[s3cmd with SeaweedFS]]
     * [[restic with SeaweedFS]]
   * [[Migrate to Filer Store]]
