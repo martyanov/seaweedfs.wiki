@@ -157,3 +157,22 @@ Threads fairness:
 
 
 ```
+
+### Unmount ###
+
+Sometimes `weed mount` can not start if the last mount process was not cleaned up.
+
+You can clean up with these commands. Try any of them until it works:
+
+```
+// on mac
+sudo umount /the/mounted/dir
+diskutil unmount force /the/mounted/dir
+sudo umount -f /the/mounted/dir
+sudo umount -l /the/mounted/dir
+
+// on linux
+sudo umount -f /the/mounted/dir
+sudo umount -l /the/mounted/dir
+
+```
