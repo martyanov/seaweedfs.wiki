@@ -36,6 +36,8 @@
 * Advanced
   * [[Large File Handling]]
   * [[Optimization]]
+* Security
+  * [[Security Overview]]
 * Misc Scripts
   * [[export volume info]]
 
