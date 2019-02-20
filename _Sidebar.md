@@ -38,6 +38,7 @@
   * [[Optimization]]
 * Security
   * [[Security Overview]]
+  * [[Security Configuration]]
 * Misc Scripts
   * [[export volume info]]
 
