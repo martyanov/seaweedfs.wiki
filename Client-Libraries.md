@@ -4,25 +4,29 @@ Name | Author | Language
 ---|---|---
 [WeedPHP](https://github.com/micjohnson/weed-php/) | Mic Johnson | PHP
 [SeaweedFS Symfony bundle](https://github.com/micjohnson/weed-php-bundle) | Mic Johnson | PHP
+[PHP client for SeaweedFS](https://github.com/tystuyfzand/seaweedfs-client) | tystuyfzand | PHP
+[Module for kohana](https://github.com/bububa/kohanaphp-weedfs) | Bububa | PHP
 [SeaweedFS Node.js client](https://github.com/cruzrr/node-weedfs) | Aaron Blakely | Javascript
 [SeaweedFS Node.js client](https://github.com/atroo/node-weedfs) | atroo | Javascript
 [SeaweedFS Node](https://github.com/playlyfe/seaweedfs-node) | Johny Jose | Javascript
-[Amazon S3 API for SeaweedFS](https://github.com/tgulacsi/s3weed) | Tamás Gulácsi |  Go
-[File store upload test](https://github.com/tgulacsi/filestore-upload-test) | Tamás Gulácsi | Go
+[jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
+[seaweedfs client pluggin for egg.js](https://github.com/aliwalker/egg-seaweed-client) | aliwalker | Javascript
+[Weedo](https://github.com/ginuerzh/weedo) | Ginuerzh |  Go
+[goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
+[goseaweedfs](https://github.com/linxGnu/goseaweedfs) | linxGnu |  Go
+[Weedharvester](https://github.com/ChristianNorbertBraun/Weedharvester) | ChristianNorbertBraun | Go
 [Java SeaweedFS client](https://github.com/zenria/Weed-FS-Java-Client) | Zenria | Java
 [SeaweedFS Client](https://github.com/lokra/seaweedfs-client) | Lokra Studio | Java
+[SeaweedFS Client For Java](https://github.com/Shuyun123/seaweedfs-java-client) | Shuyun123 | Java
 [Python-weed](https://github.com/darkdarkfruit/python-weed) | Darkdarkfruit | Python
-[Pyweed](https://github.com/utek/pyweed) | Utek | Python
-[Camlistore blobserver Storage](https://github.com/tgulacsi/camli-weed) | Tamás Gulácsi | Go
-[Scala SeaweedFS client](https://github.com/chiradip/WeedFsScalaClient) | Chiradip | Scala
-[Module for kohana](https://github.com/bububa/kohanaphp-weedfs) | Bububa | PHP
-[Weedo](https://github.com/ginuerzh/weedo) | Ginuerzh |  Go
 [Django-weed](https://github.com/ProstoKSI/django-weed) | ProstoKSI | Python
+[Pyweed](https://github.com/utek/pyweed) | Utek | Python
+[Scala SeaweedFS client](https://github.com/chiradip/WeedFsScalaClient) | Chiradip | Scala
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
-[goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
-[jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
 [seaweedfs client](https://github.com/TheCageMan/seaweedfs-client) | TheCageMan |  C#
-[goseaweedfs](https://github.com/linxGnu/goseaweedfs) | linxGnu |  Go
+[C# client library for the SeaweedFS](https://github.com/TerabyteX/WeedCSharpClient) | TerabyteX |  C#
+[Erlang SeaweedFS Client](https://github.com/Neurotec/seaweedfs.erl) | Neurotec | Erlang
+
 
 ## Projects using SeaweedFS
 
