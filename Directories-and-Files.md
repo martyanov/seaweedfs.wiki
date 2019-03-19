@@ -90,7 +90,7 @@ It is easy to switch between different filer stores (except memory store).
 
 For example:
 ```sh
-weed filer.export -sourceStore=mysql -targetStroe=cassandra
+weed filer.export -sourceStore=mysql -targetStore=cassandra
 ```
 
 ### Extending Storage Options
