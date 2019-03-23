@@ -32,6 +32,7 @@
   * [[Use Cases]]
   * [[Actual Users]]
 * Operations
+  * [[weed shell]]
   * [[Data Backup]]
   * [[Deployment to Kubernetes and Minikube]]
 * Advanced
