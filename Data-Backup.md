@@ -1,6 +1,3 @@
-As mentioned in [#421](https://github.com/chrislusf/seaweedfs/issues/421), the `weed backup` command is broken now. The recommended way is to use `rsync`.
-
----
 
 The most important thing for storage is to keep data safe and not losing them. It gives you a comfort of thought that your data is safely backup.
 
