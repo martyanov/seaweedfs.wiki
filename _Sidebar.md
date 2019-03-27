@@ -1,6 +1,5 @@
 * Getting Started
   * [[Getting Started]]
-  * [[Web Interface]]
   * [[Benchmarks]]
   * [[FAQ]]
 * API
