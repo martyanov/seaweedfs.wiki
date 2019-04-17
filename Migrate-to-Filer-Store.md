@@ -2,7 +2,7 @@ If there are already a lot of files, how to move them to the SeaweedFS the most 
 
 ### 1. Setup Filer
 1. create a filer.toml file, see the output of "weed scaffold -config=filer"
-1. choose and setup a filer data store. It is OK to just pick one and use it. You can always switch later. For example: `weed filer.export -sourceStore=mysql -targetStroe=cassandra`
+1. choose and setup a filer data store. It is OK to just pick one and use it. You can always switch later.
 3. start the filer
 > Example: `weed filer -master=localhost:9333`
 

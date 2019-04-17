@@ -86,11 +86,28 @@ The Filer Store persists all file metadata and directory information.
 | Postgres     | O(logN)| unlimited | Local or Distributed, Fast     |Atomic| | Easy to manage, export |
 
 #### Switching between different Stores
-It is easy to switch between different filer stores (except memory store).
+It is easy to switch between different filer stores.
 
 For example:
 ```sh
-weed filer.export -sourceStore=mysql -targetStore=cassandra
+
+# first save current filer meta data
+
+$ weed shell
+> fs.cd   http://filerHost:filerPort/
+> fs.meta.save
+...
+total 65 directories, 292 files
+meta data for http://localhost:8888/ is saved to localhost-8888-20190417-005421.meta
+> exit
+
+# now switch to a new filer, and load the previously saved metadata
+$ weed shell
+> fs.meta.load localhost-8888-20190417-005421.meta
+...
+total 65 directories, 292 files
+localhost-8888-20190417-005421.meta is loaded to http://localhost:8888/
+
 ```
 
 ### Extending Storage Options
