@@ -24,6 +24,7 @@
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
   * [[Hadoop Compatible File System]]
+  * [[WebDAV]]
 * Async Replication
   * [[Async Replication to another Filer]]
   * [[Backup to Cloud]]
