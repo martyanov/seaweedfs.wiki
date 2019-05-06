@@ -38,6 +38,7 @@
 * Advanced
   * [[Large File Handling]]
   * [[Optimization]]
+  * [[Volume Management]]
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
