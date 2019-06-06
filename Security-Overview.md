@@ -56,3 +56,9 @@ JWT Summary:
 * JWT only has permission to create/modify/delete one fileId.
 * The volume server HTTP access is only for read, and only if the fileId is known. There are no way to iterate all files.
 * All other volume server HTTP accesses are disabled when `jwt.signing` is enabled.
+
+## JWT for Read Access Control
+The volume server can also check JWT for reads. This mode does not work with `weed filer`. But this could be useful if the volume server is exposed to public and you do not want anyone to access it with a URL, e.g., paid content.
+
+* To enable it, set the `jwt.signing.read.key` in `security.toml` file.
+* To obtain a JWT for read, the JWT can be read from the response header `Authorization` of  `http://<master>:<port>/dir/lookup?fileId=xxxxx&read=yes`.
