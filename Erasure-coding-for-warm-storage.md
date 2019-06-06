@@ -35,9 +35,9 @@ In case of missing data shards or read failures from server B, server A will try
 
 ## Read Performance
 
-For this test, I started 4 volume servers. With each volume divided into 14 shards, 
+For this test, I started 4 volume servers. With each volume divided into 14 shards, each server will host 3 or 4 volumes. If one volume server is down, the data will still be readable and repairable.
 
-Normal read performance by `weed benchmark -master localhost:9334 -n 102040 -collection=t -write=true`
+Here are the benchmark numbers by `weed benchmark -master localhost:9334 -n 102040 -collection=t -write=true`
 ```
 ------------ Randomly Reading Benchmark ----------
 Completed 30822 of 102040 requests, 30.2% 30815.7/s 31.0MB/s
@@ -67,8 +67,11 @@ Percentage of the requests served within a certain time (ms)
   100%     40.5 ms
 ```
 
-After I force to erasure encode the volumes by `ec.encode -collection t -quietFor 1s -fullPercent=0.001`
-Normal EC read performance by `weed benchmark -master localhost:9334 -n 102040 -collection=t -write=false`. You may need to run it twice because of some one-time read for the volume version. The EC read performance is about half of the normal volume read, because of the extra network hop.
+Then I force to erasure encode the volumes by `ec.encode -collection t -quietFor 1s -fullPercent=0.001`
+
+Here is the normal EC read performance by `weed benchmark -master localhost:9334 -n 102040 -collection=t -write=false`. 
+
+You may need to run it twice because of some one-time read for the volume version. The EC read performance is about half of the normal volume read, because of the extra network hop.
 
 ```
 ------------ Randomly Reading Benchmark ----------
@@ -104,7 +107,7 @@ Percentage of the requests served within a certain time (ms)
   100%     24.9 ms
 ```
 
-Now let's stop one server, which has 3 or 4 data shards on it. There is a costly read repair required for about 28.6% of the data.
+Now let's stop one of the 4 servers. There will be 3 or 4 shards missing, out of the total 14 shards. It is still readable. But the read speed is slower because the volume server needs to contact all other servers to reconstruct the missing data.
 
 ```
 ------------ Randomly Reading Benchmark ----------
