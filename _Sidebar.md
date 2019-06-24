@@ -33,7 +33,7 @@
   * [[Use Cases]]
   * [[Actual Users]]
 * Operations
-  * [[Monitoring Metrics]]
+  * [[System Metrics]]
   * [[weed shell]]
   * [[Data Backup]]
   * [[Deployment to Kubernetes and Minikube]]
