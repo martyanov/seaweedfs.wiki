@@ -2,6 +2,8 @@ SeaweedFS uses [Prometheus](https://prometheus.io/) to store the metrics and [Gr
 
 Master | Volume Server | Filer => Prometheus Gateway => Prometheus Server => Grafana
 
+Note: Setting Prometheus, gateway, and Grafana can be simplified with this https://github.com/evnsio/prom-stack
+
 ## Configuration
 
 Just add a metrics address to `weed master` or `weed server` command line options. If you have multiple masters, please add it to all the master command line options.
