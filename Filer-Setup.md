@@ -9,3 +9,5 @@ Or if you just want to take a look:
 ```
   weed scaffold -config=filer 
 ```
+
+See more at [[Directories-and-Files]]
