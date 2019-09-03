@@ -126,7 +126,10 @@ And modify the configuration at runntime:
 ```
 
 # Installation for HBase
-If HBase is used, create a folder and configure the HBase root directory in `etc/hbase/conf/hbase-site.xml`:
+
+Copy the seaweedfs-hadoop2-client-x.x.x.jar to `${HBASE_HOME}/lib`.
+
+And add the following 2 properties in `${HBASE_HOME}/conf/hbase-site.xml`:
 
 ```
 <configuration>
@@ -134,9 +137,14 @@ If HBase is used, create a folder and configure the HBase root directory in `etc
         <name>hbase.rootdir</name>
         <value>seaweedfs://localhost:8888/hbase</value>
     </property>
+  <property>
+      <name>fs.seaweedfs.impl</name>
+      <value>seaweed.hdfs.SeaweedFileSystem</value>
+  </property>
 </configuration>
 ```
-# Supported Operations
+
+# Supported HDFS Operations
 ```
     bin/hdfs dfs -appendToFile README.txt /weedfs/weedfs.txt
     bin/hdfs dfs -cat /weedfs/weedfs.txt
@@ -179,6 +187,7 @@ If HBase is used, create a folder and configure the HBase root directory in `etc
   renameSnapshot
   setrep
 ```
+
 
 # Notes
 ## Atomicity
