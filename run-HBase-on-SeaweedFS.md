@@ -16,3 +16,7 @@ Two steps to run HBase on SeaweedFS
   </property>
 </configuration>
 ```
+
+Visit HBase Web UI at `http://<hostname>:16010` to confirm that HBase is running on SeaweedFS
+
+![](HBaseOnSeaweedFS.png)
