@@ -45,6 +45,7 @@
   * [[Large File Handling]]
   * [[Optimization]]
   * [[Volume Management]]
+  * [[Cloud Tier]]
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
