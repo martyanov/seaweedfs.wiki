@@ -15,6 +15,7 @@ The Filer Store persists all file metadata and directory information.
 | TiDB         | O(logN)| unlimited | Distributed, Fast     |Atomic| | Scalable |
 | CockroachDB  | O(logN)| unlimited | Distributed, Fast     |Atomic| | Scalable |
 | Etcd     | O(logN)| ~10GB | Distributed, 10,000 writes/sec     || | No SPOF. High Availability.|
+| TiKV     | O(logN)| unlimited | Local or Distributed, Fast     |Atomic| | Easy to manage |
 
 #### Switching between different Stores
 It is easy to switch between different filer stores.

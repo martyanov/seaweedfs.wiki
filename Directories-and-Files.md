@@ -49,7 +49,7 @@ Filer has a persistent client connecting to Master, to get the location updates 
 There are no network round trip to lookup the volume id location.
 
 For file reads:
-1. Filer lookup metadata from Filer Store, which can be Cassandra/Mysql/Postgres/Redis/LevelDB/etcd.
+1. Filer lookup metadata from Filer Store, which can be Cassandra/Mysql/Postgres/Redis/LevelDB/etcd/TiKV.
 2. Filer read from volume servers and pass along to the read request.
 ![](FilerRead.png)
 
