@@ -36,11 +36,11 @@ curl "http://localhost:8888/path/to/sources/README.md"
 curl -F "filename=@Makefile" "http://localhost:8888/path/to/sources/new_name"
 curl "http://localhost:8888/path/to/sources/new_name"
 
-# list sub folders and files, use browser to visit this url: "http://localhost:8888/path/to/sources/"
+# list sub folders and files, use browser to visit this url: "http://localhost:8888/path/to/"
 # To list the results in JSON:
-curl -H "Accept: application/json" "http://localhost:8888/path/to/sources/new_name"
+curl -H "Accept: application/json" "http://localhost:8888/path/to"
 # To list the results in pretty JSON
-curl -H "Accept: application/json" "http://localhost:8888/path/to/sources/new_name?pretty=y"
+curl -H "Accept: application/json" "http://localhost:8888/path/to?pretty=y"
 
 # The directory list limit is default to 100
 # if lots of files under this folder, here is a way to efficiently paginate through all of them
