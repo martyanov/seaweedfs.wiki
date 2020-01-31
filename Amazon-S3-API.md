@@ -14,6 +14,7 @@ Currently, the following APIs are supported.
 * PutObject
 * GetObject
 * HeadObject
+* CopyObject
 * DeleteObject
 * ListObjectsV2
 * ListObjectsV1
@@ -29,7 +30,7 @@ Currently, the following APIs are supported.
 * CompleteMultipartUpload
 * AbortMultipartUpload
 * ListMultipartUploads
-
+* CopyObjectPart
 ```
 TODO:
 * Copy
