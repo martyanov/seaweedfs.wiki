@@ -32,8 +32,6 @@ Currently, the following APIs are supported.
 * ListMultipartUploads
 * CopyObjectPart
 ```
-TODO:
-* Copy
 
 Not planned:
 * ACL
