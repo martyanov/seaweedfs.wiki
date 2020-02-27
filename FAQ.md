@@ -70,7 +70,7 @@ If you mount SeaweedFS filer on MacOS, sometimes when restarting "weed mount -di
 
 To fix this, do mount:
 
-    chris:tmp chris$ mount
+    $ mount
     /dev/disk1s1 on / (apfs, local, journaled)
     devfs on /dev (devfs, local, nobrowse)
     /dev/disk1s4 on /private/var/vm (apfs, local, noexec, journaled, noatime, nobrowse)
@@ -82,7 +82,7 @@ To fix this, do mount:
 
 The last line shows the folder that already mounted something. Need to unmount it first.
 
-    chris:tmp chris$ umount weed@osxfuse0
+    $ umount weed@osxfuse0
 
 
 That should be it!
