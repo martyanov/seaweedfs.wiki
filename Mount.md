@@ -26,9 +26,19 @@ weed mount -filer=localhost:8888 -dir=~/folder_on_seaweedfs -filer.path=/home/ch
 Now you can operate the SeaweedFS files, browsing or modifying directories and files, in local file system. 
 To unmount, just shut it down the "weed mount".
 
+#### Mount outside of a SeaweedFS cluster
+
+Besides connecting to filer server, `weed mount` also directly connects to volume servers directly for better performance. However, if the SeaweedFS cluster is started by Kubernetes or docker-compose, the volume servers only knows its own IP addresses inside the cluster, which are not accessible by `weed mount`.
+
+`weed mount -outsideContainerClusterMode` option can help here. It assumes:
+  * All volume server containers are accessible through the same hostname or IP address as the filer.
+  * All volume server container ports are open external to the cluster.
+
+So the `weed mount -outsideContainerClusterMode -filer=<filerHostname:filerPort>` will use the filer server's hostname to replace volume servers' hostname, but keeping the volume servers' port number unchanged.
+
 ### Weed Mount Architecture
 
-"weed mount" has a persistent client connecting to Master, to get the location updates of all volumes.
+`weed mount` has a persistent client connecting to Master, to get the location updates of all volumes.
 There are no network round trip to lookup the volume id location.
 
 For reads:
