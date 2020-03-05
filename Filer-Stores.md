@@ -2,7 +2,7 @@
 
 The Filer Store persists all file metadata and directory information.
 
-| Filer Store Name | Lookup | number of entries in a folder | Scalability | Renaming | TTL | Note |
+| Filer Store Name | Lookup | number of entries in a folder | Scalability | Directory Renaming | TTL | Note |
 | ---------------- | -- | -- | -- | -- | -- | -- |
 | memory       | O(1)   | limited by memory | Local, Fast                | | | for testing only, no persistent storage |
 | leveldb      | O(logN)| unlimited | Local, Very Fast               | | | Default, fairly scalable |
