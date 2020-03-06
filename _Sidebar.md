@@ -17,6 +17,7 @@
   * [[Directories and Files]]
     * [[Filer Cassandra Setup]]
     * [[Filer Stores]]
+  * [[Filer Data Encryption]]
   * [[Filer Commands and Operations]]
   * [[Mount]]
   * [[Amazon S3 API]]
