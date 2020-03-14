@@ -18,12 +18,28 @@ $ mvn package
 $ ls -al target/seaweedfs-hadoop3-client-*.jar
 
 ```
-Or you can download the latest version from MavenCentral
-* https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop2-client
-* http://central.maven.org/maven2/com/github/chrislusf/seaweedfs-hadoop2-client/
+Maven
+```
+<dependency>
+  <groupId>com.github.chrislusf</groupId>
+  <artifactId>seaweedfs-hadoop3-client</artifactId>
+  <version>1.2.5</version>
+</dependency>
 
-* https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop3-client
-* http://central.maven.org/maven2/com/github/chrislusf/seaweedfs-hadoop3-client/
+or 
+
+<dependency>
+  <groupId>com.github.chrislusf</groupId>
+  <artifactId>seaweedfs-hadoop2-client</artifactId>
+  <version>1.2.5</version>
+</dependency>
+
+```
+
+Or you can download the latest version from MavenCentral
+* https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop2-client/1.2.5/seaweedfs-hadoop2-client-1.2.5.jar
+
+* https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop3-client/1.2.5/seaweedfs-hadoop3-client-1.2.5.jar
 
 # Test SeaweedFS on Hadoop
 
