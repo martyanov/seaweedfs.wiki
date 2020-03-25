@@ -22,7 +22,7 @@ Yes.
 
 * **SSD friendly**: SeaweedFS data is all append-only and create less stress to the disks, especially SSDs with a limited number of write cycles. SeaweedFS can maximumly reduce writes to the same SSD cell, thus increase its lifespan.
 
-* **Bitrot Protection**:Entries on volume servers are CRC checked for any possible changes on server side and accessible via Etag. For Filer and S3 APIs, the files are also checked via MD5 Etag.
+* **Bitrot Protection**: Entries on volume servers are CRC checked for any possible changes on server side and accessible via Etag. For Filer and S3 APIs, the files are also checked via MD5 Etag.
 
 * **Replication**: Each file can have its own replication strategy. Erasure encoding not only saves space, but also can tolerate loss of 4 shards of data.
 
@@ -34,7 +34,9 @@ Yes.
 
 ### How is it optimized for small files? How small is small files?
 
-Optimization for small files is actually optimization for large amount of files. The file size does not matter. Filer server would chunk the files.
+Optimization for small files is actually optimization for large amount of files. The file size does not matter. 
+
+Filer server would automatically chunk the files if necessary.
 
 ### Does it support large files, e.g., 500M ~ 10G?
 Large file will be automatically split into chunks, in `weed filer`, `weed mount`, `weed filer.copy`, etc.
