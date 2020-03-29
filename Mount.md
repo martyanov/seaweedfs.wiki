@@ -65,7 +65,7 @@ $ sysbench --test=fileio --file-total-size=1G prepare
 $ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=300 --max-requests=0 --num-threads=1 run
 WARNING: the --test option is deprecated. You can pass a script name or path on the command line without any options.
 WARNING: --max-time is deprecated, use --time instead
-sysbench 1.0.15 (using bundled LuaJIT 2.1.0-beta2)
+sysbench 1.0.19 (using bundled LuaJIT 2.1.0-beta2)
 
 Running the test with following options:
 Number of threads: 1
@@ -88,28 +88,28 @@ Threads started!
 
 
 File operations:
-    reads/s:                      1246.96
-    writes/s:                     831.31
-    fsyncs/s:                     2660.22
+    reads/s:                      3904.55
+    writes/s:                     2603.03
+    fsyncs/s:                     8330.06
 
 Throughput:
-    read, MiB/s:                  19.48
-    written, MiB/s:               12.99
+    read, MiB/s:                  61.01
+    written, MiB/s:               40.67
 
 General statistics:
-    total time:                          300.0036s
-    total number of events:              1421441
+    total time:                          300.0054s
+    total number of events:              4451261
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    0.21
-         max:                                  175.59
-         95th percentile:                        0.84
-         sum:                               298364.02
+         avg:                                    0.07
+         max:                                  417.52
+         95th percentile:                        0.10
+         sum:                               295968.92
 
 Threads fairness:
-    events (avg/stddev):           1421441.0000/0.00
-    execution time (avg/stddev):   298.3640/0.00
+    events (avg/stddev):           4451261.0000/0.00
+    execution time (avg/stddev):   295.9689/0.00
 
 
 ```
@@ -119,7 +119,7 @@ $ sysbench --test=fileio --file-total-size=1G --file-test-mode=rndrw --max-time=
 WARNING: the --test option is deprecated. You can pass a script name or path on the command line without any options.
 WARNING: --num-threads is deprecated, use --threads instead
 WARNING: --max-time is deprecated, use --time instead
-sysbench 1.0.15 (using bundled LuaJIT 2.1.0-beta2)
+sysbench 1.0.19 (using bundled LuaJIT 2.1.0-beta2)
 
 Running the test with following options:
 Number of threads: 32
@@ -142,28 +142,28 @@ Threads started!
 
 
 File operations:
-    reads/s:                      10354.73
-    writes/s:                     6903.22
-    fsyncs/s:                     22103.56
+    reads/s:                      17228.16
+    writes/s:                     11485.52
+    fsyncs/s:                     36766.81
 
 Throughput:
-    read, MiB/s:                  161.79
-    written, MiB/s:               107.86
+    read, MiB/s:                  269.19
+    written, MiB/s:               179.46
 
 General statistics:
-    total time:                          300.0432s
-    total number of events:              11806128
+    total time:                          300.0257s
+    total number of events:              19641827
 
 Latency (ms):
          min:                                    0.00
-         avg:                                    0.81
-         max:                                  158.32
-         95th percentile:                        2.81
-         sum:                              9558612.11
+         avg:                                    0.49
+         max:                                   52.57
+         95th percentile:                        1.79
+         sum:                              9546199.98
 
 Threads fairness:
-    events (avg/stddev):           368941.5000/1791.16
-    execution time (avg/stddev):   298.7066/0.01
+    events (avg/stddev):           613807.0938/872.69
+    execution time (avg/stddev):   298.3187/0.01
 
 
 ```
