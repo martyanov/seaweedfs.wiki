@@ -19,7 +19,7 @@
     * [[Filer Stores]]
   * [[Filer Data Encryption]]
   * [[Filer Commands and Operations]]
-  * [[Mount]]
+  * [[FUSE Mount]]
   * [[Amazon S3 API]]
     * [[AWS CLI with SeaweedFS]]
     * [[s3cmd with SeaweedFS]]
