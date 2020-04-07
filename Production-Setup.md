@@ -102,7 +102,7 @@ If currently only one filer is needed, just use one filer with default filer sto
 
 You can always migrate to other scalable filer store by export and import the filer meta data. See [[Filer Stores]]
 
-Run `weed scaffold -conf=filer` to generate an example `filer.toml` file.
+Run `weed scaffold -config=filer` to generate an example `filer.toml` file.
 
 The filer store to choose depends on your requirements, your existing data stores, etc.
 
