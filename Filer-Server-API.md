@@ -31,7 +31,7 @@ Examples:
 ...
 > curl -F file=@report.js "http://localhost:8888/javascript/new_name.js"    # upload the file with a different name (The local report.js becomes new_name.js on the server side.)
 {"name":"report.js","size":866,"fid":"3,034389657e","url":"http://localhost:8081/3,034389657e"}
-> curl  -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y"            # list all files under /javascript/
+> curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y"            # list all files under /javascript/
 {
   "Directory": "/javascript/",
   "Files": [
@@ -54,7 +54,7 @@ This is for embedded filer only.
 Some folder can be very large. To efficiently list files, we use a non-traditional way to iterate files. Every pagination you provide a "lastFileName", and a "limit=x". The filer locate the "lastFileName" in O(log(n)) time, and retrieve the next x files.
 
 ```bash
-curl  "http://localhost:8888/javascript/?pretty=y&lastFileName=new_name.js&limit=2"
+curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y&lastFileName=new_name.js&limit=2"
 {
   "Directory": "/javascript/",
   "Files": [
