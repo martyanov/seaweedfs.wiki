@@ -2,6 +2,8 @@
 
 Add your name here if your company is using SeaweedFS.
 
+* ![JonahNZ](https://cdn.jonahnz.com/2019/11/logo-retina.png)
+
 * [4Sight Imaging](https://www.4sightimaging.com/)
 
 * [Hypixel](https://hypixel.net/threads/dev-blog-5-storing-your-skyblock-island.2190753/)
