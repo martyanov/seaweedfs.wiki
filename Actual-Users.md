@@ -2,15 +2,14 @@
 
 Add your name here if your company is using SeaweedFS.
 
-* ![JonahNZ](https://cdn.jonahnz.com/2019/11/logo-retina.png)
-
+* https://www.jonahnz.com <img src="https://cdn.jonahnz.com/2019/11/logo-retina.png" alt="www.jonahnz.com" height="50px">
 * [4Sight Imaging](https://www.4sightimaging.com/)
 
 * [Hypixel](https://hypixel.net/threads/dev-blog-5-storing-your-skyblock-island.2190753/)
 
 * ![zto-express](https://cloud.githubusercontent.com/assets/9703404/22941556/de3c9742-f320-11e6-8445-ca06a54890bd.png)
 
-* ![evercam.io](https://evercam.io/wp-content/uploads/2016/07/logo.png)
+* ![evercam.io](https://evercam.io/wp-content/themes/evercam/img/everlogo.png)
 
 * [techbay](http://www.qualebs.com/techbay/)
 
