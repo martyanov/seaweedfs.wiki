@@ -1,4 +1,4 @@
-When running large clusters, it is common to add more volume severs, or some volume servers are down, or some volume servers are replaced. These topology changes can cause missing volume replicas, or unbalanced number of volumes on volume servers.
+When running large clusters, it is common to add more volume servers, or some volume servers are down, or some volume servers are replaced. These topology changes can cause missing volume replicas, or unbalanced number of volumes on volume servers.
 
 ## Optimize volumes
 See [[Optimization]] page on how to optimize for concurrent writes and concurrent reads.
