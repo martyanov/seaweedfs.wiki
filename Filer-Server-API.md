@@ -32,19 +32,62 @@ Examples:
 > curl -F file=@report.js "http://localhost:8888/javascript/new_name.js"    # upload the file with a different name (The local report.js becomes new_name.js on the server side.)
 {"name":"report.js","size":866,"fid":"3,034389657e","url":"http://localhost:8081/3,034389657e"}
 > curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y"            # list all files under /javascript/
+curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y"
 {
-  "Directory": "/javascript/",
-  "Files": [
+  "Path": "/javascript",
+  "Entries": [
     {
-      "name": "new_name.js",
-      "fid": "3,034389657e"
+      "FullPath": "/javascript/jquery-2.1.3.min.js",
+      "Mtime": "2020-04-19T16:08:14-07:00",
+      "Crtime": "2020-04-19T16:08:14-07:00",
+      "Mode": 420,
+      "Uid": 502,
+      "Gid": 20,
+      "Mime": "text/plain; charset=utf-8",
+      "Replication": "000",
+      "Collection": "",
+      "TtlSec": 0,
+      "UserName": "",
+      "GroupNames": null,
+      "SymlinkTarget": "",
+      "Md5": null,
+      "Extended": null,
+      "chunks": [
+        {
+          "file_id": "2,087f23051201",
+          "size": 84320,
+          "mtime": 1587337694775717000,
+          "e_tag": "32015dd42e9582a80a84736f5d9a44d7",
+          "fid": {
+            "volume_id": 2,
+            "file_key": 2175,
+            "cookie": 587534849
+          },
+          "is_gzipped": true
+        }
+      ]
     },
     {
-      "name": "report.js",
-      "fid": "7,0254f1f3fd"
+      "FullPath": "/javascript/jquery-sparklines",
+      "Mtime": "2020-04-19T16:08:14-07:00",
+      "Crtime": "2020-04-19T16:08:14-07:00",
+      "Mode": 2147484152,
+      "Uid": 502,
+      "Gid": 20,
+      "Mime": "",
+      "Replication": "000",
+      "Collection": "",
+      "TtlSec": 0,
+      "UserName": "",
+      "GroupNames": null,
+      "SymlinkTarget": "",
+      "Md5": null,
+      "Extended": null
     }
   ],
-  "Subdirectories": null
+  "Limit": 100,
+  "LastFileName": "jquery-sparklines",
+  "ShouldDisplayLoadMore": false
 }
 ```
 
@@ -54,17 +97,32 @@ This is for embedded filer only.
 Some folder can be very large. To efficiently list files, we use a non-traditional way to iterate files. Every pagination you provide a "lastFileName", and a "limit=x". The filer locate the "lastFileName" in O(log(n)) time, and retrieve the next x files.
 
 ```bash
-curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y&lastFileName=new_name.js&limit=2"
+curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y&lastFileName=jquery-2.1.3.min.js&limit=2"
 {
-  "Directory": "/javascript/",
-  "Files": [
+  "Path": "/javascript",
+  "Entries": [
     {
-      "name": "report.js",
-      "fid": "7,0254f1f3fd"
+      "FullPath": "/javascript/jquery-sparklines",
+      "Mtime": "2020-04-19T16:08:14-07:00",
+      "Crtime": "2020-04-19T16:08:14-07:00",
+      "Mode": 2147484152,
+      "Uid": 502,
+      "Gid": 20,
+      "Mime": "",
+      "Replication": "000",
+      "Collection": "",
+      "TtlSec": 0,
+      "UserName": "",
+      "GroupNames": null,
+      "SymlinkTarget": "",
+      "Md5": null,
+      "Extended": null
     }
-  ]
+  ],
+  "Limit": 2,
+  "LastFileName": "jquery-sparklines",
+  "ShouldDisplayLoadMore": false
 }
-
 ```
 
 # Deletion
