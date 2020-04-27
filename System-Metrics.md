@@ -25,3 +25,7 @@ The SeaweedFS filer or volume servers will read this metrics configuration from 
 The dashboard is shared at https://grafana.com/dashboards/10423
 
 If you modify the dashboard, please share your revisions.
+
+## Example Dashboard
+
+![](https://pbs.twimg.com/media/ET7tiEcUMAIet9M?format=jpg&name=large)
