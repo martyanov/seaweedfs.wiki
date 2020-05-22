@@ -6,13 +6,17 @@ Two steps to run HBase on SeaweedFS
 
 ```
 <configuration>
-    <property>
-        <name>hbase.rootdir</name>
-        <value>seaweedfs://localhost:8888/hbase</value>
-    </property>
   <property>
-      <name>fs.seaweedfs.impl</name>
-      <value>seaweed.hdfs.SeaweedFileSystem</value>
+    <name>hbase.cluster.distributed</name>
+    <value>true</value>
+  </property>
+  <property>
+    <name>hbase.rootdir</name>
+    <value>seaweedfs://localhost:8888/hbase</value>
+  </property>
+  <property>
+    <name>fs.seaweedfs.impl</name>
+    <value>seaweed.hdfs.SeaweedFileSystem</value>
   </property>
   <property>
     <name>hbase.unsafe.stream.capability.enforce</name>
