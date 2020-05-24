@@ -34,6 +34,8 @@
 * Async Replication
   * [[Async Replication to another Filer]]
   * [[Backup to Cloud]]
+* Messaging
+  * [[Filer Metadata Events]]
 * Use Cases
   * [[Use Cases]]
   * [[Actual Users]]
