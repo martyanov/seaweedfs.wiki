@@ -90,7 +90,6 @@ weed volume -master=ip1:9333,ip2:9333,ip3:9333 -dataCenter=dc1 -rack=rack1 -dir=
 
 Additional notes:
 * If the disk space is huge and there will be a lot of volumes, configure `-index=leveldb` to reduce memory load.
-* For windows, `-max=0` does not work. You need to manually set it.
 * For busy volume servers, `-compactionMBps` can help to throttle the background jobs, e.g., compaction, balancing, encoding/decoding,etc.
 * After adding volume servers, there will not be data rebalancing. It is generally not a good idea to actively rebalance data, which cost network bandwidth and slows down other servers. Data are written to new servers after new volumes are created on them. You can use `weed shell` and run `volume.balance -force` to manually balance them.
 
