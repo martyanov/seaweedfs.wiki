@@ -24,7 +24,7 @@ topic = "seaweedfs_filer1_to_filer2"
 
 * Setup Kafka. Possibly you need to create the Kafka topic if auto topic creation is not enabled.
 
-* Configure replication. use "`weed scaffold -config=replication`" to see the notification section.
+* Configure replication. use "`weed scaffold -config=replication`" to see the source and sink sections.
 
 ```
 [source.filer]
