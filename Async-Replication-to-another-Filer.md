@@ -7,7 +7,7 @@
 There should be two Seaweed File Systems running, possibly across data centers. Each should have its filer, master, and volume servers.
 
 # Configuration
-* Configure notification. use "`weed scaffold -config=filer`" to see the notification section.
+* Configure notification. use "`weed scaffold -config=notification`" to see the notification section.
 
 ```
 [notification.log]
