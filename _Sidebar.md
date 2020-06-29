@@ -33,7 +33,7 @@
     * [[run HBase on SeaweedFS]]
 * Async Replication
   * [[Async Replication to another Filer]]
-  * [[Backup to Cloud]]
+  * [[Async Replication to Cloud]]
 * Messaging
   * [[Filer Metadata Events]]
 * Use Cases
