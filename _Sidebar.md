@@ -23,7 +23,8 @@
   * [[Add New Filer Store|Customize Filer Store]]
   * [[FUSE Mount]]
   * [[WebDAV]]
-* [[Amazon S3 API]]
+* AWS S3 Gateway
+  * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]
   * [[s3cmd with SeaweedFS]]
   * [[restic with SeaweedFS]]
