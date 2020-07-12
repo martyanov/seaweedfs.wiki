@@ -137,6 +137,7 @@ curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y&l
 ```bash
 // recursively delete all files and folders under a path
 > curl -X DELETE http://localhost:8888/path/to/dir?recursive=true
+
 // recursively delete everything, ignoring any recursive error
 > curl -X DELETE http://localhost:8888/path/to/dir?recursive=true&ignoreRecursiveError=true
 
