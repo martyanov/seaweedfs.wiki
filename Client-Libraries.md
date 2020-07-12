@@ -41,7 +41,3 @@ When developing HDFS compatible file system, which allows replacing HDFS with Se
 - An [Email River Plugin](https://github.com/medcl/elasticsearch-river-email/) for Elasticsearch uses SeaweedFS server to save attachments
 - A [Cloud CCTV Storage Platform](https://github.com/evercam/evercam-media) for [Evercam.io](https://evercam.io/) uses SeaweedFS server to save image files
 - A [lua-resty-weedfs](https://github.com/medcl/lua-resty-weedfs), Nginx backend with weedfs and file post processing with ffmpeg and graphicsmagick by Medcl
-
-## Websites using SeaweedFS
-
-- [Email to create Web Pages](http://mailp.in/) uses SeaweedFS to save email attachments.
