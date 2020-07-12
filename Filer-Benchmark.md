@@ -18,7 +18,7 @@ So not only it is fairly slow, but also it is expensive to use S3 as a key-value
 ## SeaweedFS with YCSB
 
 ### SeaweedFS Benefits
-However, still, wouldn't it be nice that you can use an unlimited disk spaces to quickly store and access files? This way, only a file name is needed to store in the main databases, which costs more for storage?
+The databases usually is much more expensive than SeaweedFS for the same capacity. It would be nice to to quickly store and access files with unlimited disk space, and only store a file name in the main database.
 
 SeaweedFS has no additional cost for API access, as long as you setup the SeaweedFS cluster. For example, it is a fixed monthly cost if running on EC2 instances. You do not need to worry about unmanageable API costs.
 
