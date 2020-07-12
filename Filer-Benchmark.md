@@ -22,7 +22,7 @@ However, still, wouldn't it be nice that you can use an unlimited disk spaces to
 
 SeaweedFS has no additional cost for API access, as long as you setup the SeaweedFS cluster. For example, it is a fixed monthly cost if running on EC2 instances. You do not need to worry about unmanageable API costs.
 
-And SeaweedFS can offload less-accessed data to S3 with [Cloud Tier], so it literally has unlimited storages.
+And SeaweedFS can offload less-accessed data to S3 with [[Cloud Tier]], so it literally has unlimited storages.
 
 ### SeaweedFS on YCSB
 
