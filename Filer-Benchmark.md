@@ -36,7 +36,7 @@ To run SeaweedFS benchmark with YCSB, just checkout the repo, and run
 
 Here is my result on my macbook. Separating SeaweedFS into multiple dedicated instances and run the YCSB client on a separate machine will have better numbers. 
 
-Of course, the numbers depends on too many factors, e.g., disk, memory, cpu, network, data size, concurrency, etc. I would like you to share your real results with your actual setups.
+Of course, the numbers depend on too many factors, e.g., disk, memory, cpu, network, data size, concurrency, etc. I would like you to share your real results with your actual setups.
 
 ```
 [OVERALL], RunTime(ms), 557512
