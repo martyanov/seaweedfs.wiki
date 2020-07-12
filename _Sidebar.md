@@ -21,6 +21,7 @@
   * [[Filer Commands and Operations]]
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
+  * [[Filer Benchmark]]
   * [[FUSE Mount]]
   * [[WebDAV]]
 * AWS S3 Gateway
