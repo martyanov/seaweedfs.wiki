@@ -152,13 +152,3 @@ bin/hadoop jar ./share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-2.10.0
 20/07/14 21:48:00 INFO fs.TestDFSIO:
 
 ```
-
-# MRbench Benchmark
-
-```
-bin/hadoop jar ./share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-2.10.0-tests.jar mrbench -inputLines 10000000 -inputType random -maps 10 -reduces 5
-
-...
-
-
-```
