@@ -48,7 +48,8 @@ bin/hadoop jar ./share/hadoop/mapreduce/hadoop-mapreduce-client-jobclient-2.10.0
 20/07/16 13:45:25 INFO fs.TestDFSIO:  Average IO rate mb/sec: 38.03
 20/07/16 13:45:25 INFO fs.TestDFSIO:   IO rate std deviation: 1.68
 20/07/16 13:45:25 INFO fs.TestDFSIO:      Test exec time sec: 218.24
-20/07/16 13:45:25 INFO fs.TestDFSIO:```
+20/07/16 13:45:25 INFO fs.TestDFSIO:
+```
 
 ## TestDFSIO read tests
 
