@@ -27,7 +27,7 @@ For example:
 # first save current filer meta data
 
 $ weed shell
-> fs.cd   http://filerHost:filerPort/
+> fs.cd /
 > fs.meta.save
 ...
 total 65 directories, 292 files
