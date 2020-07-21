@@ -17,7 +17,7 @@
   * [[Directories and Files]]
     * [[Filer Cassandra Setup]]
     * [[Filer Stores]]
-  * [[Data Structure for Large File]]
+  * [[Data Structure for Large Files]]
   * [[Filer Data Encryption]]
   * [[Filer Commands and Operations]]
   * [[Migrate to Filer Store]]
