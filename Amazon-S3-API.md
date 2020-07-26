@@ -115,3 +115,7 @@ You can create as many users as needed. Each user can have multiple credentials.
   ]
 }
 ```
+
+## Presigned URL
+
+Presigned URL is supported. See [[AWS-CLI-with-SeaweedFS#presigned-url]] for example.
