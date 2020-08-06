@@ -60,6 +60,12 @@ You can create as many users as needed. Each user can have multiple credentials.
 {
   "identities": [
     {
+      "name": "anonymous",
+      "actions": [
+        "Read"
+      ]
+    },
+    {
       "name": "some_name",
       "credentials": [
         {
