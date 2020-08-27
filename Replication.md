@@ -57,3 +57,11 @@ Now when requesting a file key, an optional "dataCenter" parameter can limit the
 ```bash
 http://localhost:9333/dir/assign?dataCenter=dc1
 ```
+
+## Fix replication
+
+If one replica is missing, there are no automatic repair right away. This is to prevent over replication due to transient volume sever failures or disconnections.
+
+To repair the missing replicas, you can use `volume.fix.replication` in `weed shell`.
+
+
