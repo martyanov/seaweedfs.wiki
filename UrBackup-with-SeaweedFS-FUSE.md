@@ -1,3 +1,5 @@
+This just mount SeaweedFS cluster to a local folder, and UrBackup saves data into it. That is it! You will get scalable storage, or use [[Cloud Tier]] to get unlimited storage.
+
 ## Start SeaweedFS cluster and mount to a local directory
 
 First, start SeaweedFS master, volume server, and filer. Or just run `weed server -dir=<storage_dir> -filer`
