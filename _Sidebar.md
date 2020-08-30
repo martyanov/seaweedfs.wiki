@@ -57,3 +57,5 @@
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
+* Misc Use Case Examples
+  * [[UrBackup with SeaweedFS FUSE]]
