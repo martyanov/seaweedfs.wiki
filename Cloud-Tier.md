@@ -21,7 +21,7 @@ If one volume is tiered to the cloud,
 Compared to direct S3 storage, this is both faster and cheaper!
 
 * Cheaper!
-  * Avoid the API access cost, which will hit your wallet after you went all-in S3.
+  * Reduce the API access cost to almost nothing, which is often forgotten at first, but will hit your wallet unexpectedly after you go all-in with S3.
   * Use lower cost storage tiers.
   * Compression
 * Faster!
