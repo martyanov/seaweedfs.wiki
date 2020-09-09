@@ -20,6 +20,25 @@ weed filer.sync -a <filer1_host>:<filer1_port> -b <filer2_host>:<filer2_port> -i
 
 ```
 
+## More clusters?
+
+If there are 3 or more clusters, you can choose fully connected setup or chained setup.
+
+### Fully Connected Setup
+
+Run one `weed filer.sync` for each pair of clusters.
+
+```
+cluster1 <-- filer.sync --> cluster2
+cluster2 <-- filer.sync --> cluster3
+cluster3 <-- filer.sync --> cluster1
+```
+
+### Chained Setup
+```
+cluster1 <-- filer.sync --> cluster2 <-- filer.sync --> cluster3
+```
+
 # How it works?
 
 Each filer has its own local change logs. `weed filer.sync` will read the logs and replay them in the other cluster.
@@ -27,4 +46,6 @@ Each filer has its own local change logs. `weed filer.sync` will read the logs a
 `weed filer.sync` also remembers each filer's "signature" and replication checkpoints. So you can stop `weed filer.sync` and start it later safely.
 
 Also, the "signature" will ensure same change will only be applied once in one filer. Active-Active synchronization would not cause multiple ping-pong changes for one file update.
+
+
 
