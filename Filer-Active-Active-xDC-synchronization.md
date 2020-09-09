@@ -1,6 +1,6 @@
 # What can it do?
 
-If you have two SeaweedFS clusters using filers, now you can asynchronously replicate changes to each other.
+If you have two or more SeaweedFS clusters using filers, now you can asynchronously replicate changes to each other.
 
 It can run either in Active-Active mode or Active-Passive mode.
 
