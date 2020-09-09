@@ -39,6 +39,26 @@ cluster3 <-- filer.sync --> cluster1
 cluster1 <-- filer.sync --> cluster2 <-- filer.sync --> cluster3
 ```
 
+### One-Master-Multiple-Slaves
+
+With `weed filer.sync -isActivePassive` configured, nothing stops you from setting up multiple following clusters.
+
+```
+cluster1  -- filer.sync --> cluster2
+cluster1  -- filer.sync --> cluster3
+cluster1  -- filer.sync --> cluster4
+```
+
+### Multiple-Master-Multiple-Slaves
+
+This should also work.
+
+```
+
+cluster1  <-- filer.sync --> cluster2 -- filer.sync --> cluster3 -- filer.sync --> cluster4
+
+```
+
 # How it works?
 
 Each filer has its own local change logs. `weed filer.sync` will read the logs and replay them in the other cluster.
