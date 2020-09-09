@@ -22,11 +22,13 @@ weed filer.sync -a <filer1_host>:<filer1_port> -b <filer2_host>:<filer2_port> -i
 
 ## More clusters?
 
-If there are 3 or more clusters, you can choose fully connected setup or chained setup.
+If there are 3 or more clusters, you can choose fully connected setup or chained setup, or more complicated topology.
+
+In a sense, you can mix and match to setup filer synchronization as you wish.
 
 ### Fully Connected Setup
 
-Run one `weed filer.sync` for each pair of clusters.
+Run one `weed filer.sync` for each pair of clusters. The fully connected topology provides redundancy in case of network failures.
 
 ```
 cluster1 <-- filer.sync --> cluster2
@@ -51,7 +53,7 @@ cluster1  -- filer.sync --> cluster4
 
 ### Multiple-Master-Multiple-Slaves
 
-This should also work.
+This should also work, multiple active-active clusters, with chained following clusters.
 
 ```
 
