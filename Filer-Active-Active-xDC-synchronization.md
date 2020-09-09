@@ -69,5 +69,7 @@ Each filer has its own local change logs. `weed filer.sync` will read the logs a
 
 Also, the "signature" will ensure same change will only be applied once in one filer. Active-Active synchronization would not cause multiple ping-pong changes for one file update.
 
+# Limitations
 
+This should be fairly scalable. However, it is limited by network bandwidth and latency. So even though changes are received within milliseconds and replayed right away, there would be data discrepancies if a file is changed quickly in two distant data centers.
 
