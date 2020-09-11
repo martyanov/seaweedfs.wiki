@@ -31,6 +31,7 @@ Currently, the following APIs are supported.
 * AbortMultipartUpload
 * ListMultipartUploads
 * CopyObjectPart
+* ListObjectParts
 ```
 
 Not included:
