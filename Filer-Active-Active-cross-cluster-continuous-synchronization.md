@@ -60,7 +60,8 @@ This should also work, multiple active-active clusters, with chained following c
 ```
 
 cluster1  <-- filer.sync --> cluster2 -- filer.sync --> cluster3 -- filer.sync --> cluster4
-
+                                                             |
+                                                             +----- filer.sync --> cluster5
 ```
 
 # How it works?
