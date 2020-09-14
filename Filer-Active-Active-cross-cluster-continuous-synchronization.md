@@ -20,7 +20,7 @@ weed filer.sync -a <filer1_host>:<filer1_port> -b <filer2_host>:<filer2_port> -i
 
 ```
 
-At the beginning, it will bootstrap from the beginning of time, or resumes from the last replication checkpoint. Later, it will just run continuously and persists checkpoints periodically.
+At the beginning, it will bootstrap from the beginning of time, or resume from the last replication checkpoint. Later, it will just run continuously and persist checkpoints periodically.
 
 ## More clusters?
 
