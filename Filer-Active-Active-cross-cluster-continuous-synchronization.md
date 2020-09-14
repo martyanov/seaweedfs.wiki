@@ -24,7 +24,7 @@ At the beginning, it will bootstrap from the beginning of time, or resume from t
 
 ## More clusters?
 
-If there are 3 or more clusters, you can choose fully connected setup or chained setup, or more complicated topology.
+If there are 3 or more clusters, you can choose fully connected setup or chained setup, or any more complicated topology.
 
 In a sense, you can mix and match to setup filer synchronization as you wish.
 
