@@ -23,7 +23,7 @@
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
   * [[Filer Store Replication]]
-  * [[Filer Active-Active xDC synchronization]]
+  * [[Filer Active Active cross cluster continuous synchronization]]
   * [[Filer Benchmark]]
   * [[FUSE Mount]]
   * [[WebDAV]]
