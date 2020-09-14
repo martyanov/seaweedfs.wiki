@@ -19,7 +19,7 @@ So when using multiple filers, this `-peers=xxx` option is needed. If not, a FUS
 
 The second point is about metadata replication. 
 
-This `-peers=xxx` can synchronize the meta data in the filer stores. If filers are using shared filer stores, this is optional.
+This `-peers=...` can synchronize the meta data in the filer stores. If filers are using shared filer stores, this is optional.
 
 It can also enables Active-Active or one-directional replication.
 
