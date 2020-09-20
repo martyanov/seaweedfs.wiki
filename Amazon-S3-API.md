@@ -19,6 +19,7 @@ Currently, the following APIs are supported.
 * ListObjectsV2
 * ListObjectsV1
 * DeleteMultipleObjects
+* PostPolicy
 
 // Bucket operations
 * PutBucket
