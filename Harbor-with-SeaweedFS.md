@@ -39,7 +39,7 @@ docker run -p 5000:5000 --restart=always -v ./config.yml:/etc/docker/registry/co
 ```
 
 
-Now you can use the harbor running in your <ip>:5000.
+Now you can use the harbor running in your `<ip>:5000`.
 
 ```
 $ docker pull nginx:1.13.5-alpine
