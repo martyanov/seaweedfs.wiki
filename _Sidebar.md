@@ -60,4 +60,5 @@
   * [[Security Overview]]
   * [[Security Configuration]]
 * Misc Use Case Examples
-  * [[UrBackup with SeaweedFS FUSE]]
+  * [[UrBackup with SeaweedFS]]
+  * [[Harbor with SeaweedFS]]
