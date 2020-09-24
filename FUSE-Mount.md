@@ -9,6 +9,7 @@ With "weed mount", the files can be operated as a local file. The following oper
 * chmod
 * chown
 * soft link
+* hard link
 * display free disk space
 
 ### Mount as FUSE
