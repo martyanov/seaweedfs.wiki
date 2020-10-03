@@ -21,6 +21,11 @@ Currently, the following APIs are supported.
 * DeleteMultipleObjects
 * PostPolicy
 
+// Object Tagging
+* GetObjectTagging
+* PutObjectTagging
+* DeleteObjectTagging
+
 // Bucket operations
 * PutBucket
 * DeleteBucket
