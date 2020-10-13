@@ -1,0 +1,32 @@
+fileContent = WeedMount.ReadFile{
+  metadata = WeedFiler.ReadMetaData{
+    metadata = FilerStore.ReadMetaData{}
+  }
+  location = WeedFiler.LookupVolumeId{
+    location = Master.LookupVolumeId{}
+  }
+  chunks = VolumeServer.ReadChunks(){}
+}
+
+success = WeedMount.WriteFile{
+  fileIds = WeedFiler.Assign{
+    fileIds = Master.Assign{}
+  }
+  success = VolumeServer.WriteChunks(fileId){}
+  success = WeedFiler.WriteMetaData{
+    success = FilerStore.SaveMetaData{}
+    VolumeServer.PurgeOldChunks{}
+  }
+}
+
+metadata = Filer.Read(path){
+  metadata = FilerStore.Lookup(path)
+}
+volumeServerLocation = WeedMaster.Lookup(volumdId)
+content = VolumeServer.Read(fileId) {
+}
+
+fileContent = WeedMount.ReadFile{
+  metadata = WeedFiler.ReadMetaData{}
+  chunks = VolumeServer.ReadChunks(){}
+}

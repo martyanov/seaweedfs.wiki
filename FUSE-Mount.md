@@ -44,7 +44,8 @@ There are no network round trip to lookup the volume id location.
 
 For reads:
 1. Client Reads File Metadata => Weed Filer => Weed Filer database (LevelDB, Cassandra, Redis, Mysql, Postgres, etc)
-2. Client Reads File Chunks => Weed Volume Servers
+2. Client optionally lookup volume Id => Weed Filer => Weed Master
+3. Client Reads File Chunks => Weed Volume Servers
 
 ![](MountRead.png)
 
