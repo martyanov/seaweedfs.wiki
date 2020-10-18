@@ -23,7 +23,7 @@ Maven
 <dependency>
   <groupId>com.github.chrislusf</groupId>
   <artifactId>seaweedfs-hadoop3-client</artifactId>
-  <version>1.5.0</version>
+  <version>1.5.1</version>
 </dependency>
 
 or 
@@ -31,16 +31,16 @@ or
 <dependency>
   <groupId>com.github.chrislusf</groupId>
   <artifactId>seaweedfs-hadoop2-client</artifactId>
-  <version>1.5.0</version>
+  <version>1.5.1</version>
 </dependency>
 
 ```
 
 Or you can download the latest version from MavenCentral
 * https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop2-client
-  * [seaweedfs-hadoop2-client-1.5.0.jar](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop2-client/1.5.0/seaweedfs-hadoop2-client-1.5.0.jar)
+  * [seaweedfs-hadoop2-client-1.5.1.jar](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop2-client/1.5.1/seaweedfs-hadoop2-client-1.5.1.jar)
 * https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-hadoop3-client
-  * [seaweedfs-hadoop3-client-1.5.0.jar](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop3-client/1.5.0/seaweedfs-hadoop3-client-1.5.0.jar)
+  * [seaweedfs-hadoop3-client-1.5.1.jar](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop3-client/1.5.1/seaweedfs-hadoop3-client-1.5.1.jar)
 
 # Test SeaweedFS on Hadoop
 
