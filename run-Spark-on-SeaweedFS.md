@@ -59,7 +59,7 @@ file:///usr/local/spark/examples/jars/spark-examples_2.12-3.0.0.jar
 ```
 
 
-# My Example
+# A Full Example
 Here is my local example switching everything to SeaweedFS.
   1. this is my local spark-defaults.conf
 ```
