@@ -1,5 +1,5 @@
 WeedMount.Start{
-  meta_updates = WeedFiler.Subscribe{
+  meta_updates = WeedFiler.PublishSubscribe{
   }
 }
 fileContent = WeedMount.ReadFile{
