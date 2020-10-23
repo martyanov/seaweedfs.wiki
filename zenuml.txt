@@ -1,7 +1,8 @@
-fileContent = WeedMount.ReadFile{
-  metadata = WeedFiler.ReadMetaData{
-    metadata = FilerStore.ReadMetaData{}
+WeedMount.Start{
+  meta_updates = WeedFiler.Subscribe{
   }
+}
+fileContent = WeedMount.ReadFile{
   location = WeedFiler.LookupVolumeId{
     location = Master.LookupVolumeId{}
   }
