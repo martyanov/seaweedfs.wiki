@@ -27,6 +27,7 @@
   * [[Filer Benchmark]]
   * [[FUSE Mount]]
   * [[WebDAV]]
+  * [[File Change Data Capture]]
 * AWS S3 Gateway
   * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]
