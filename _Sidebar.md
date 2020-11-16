@@ -28,6 +28,7 @@
   * [[FUSE Mount]]
   * [[WebDAV]]
   * [[Filer Change Data Capture]]
+  * [[Path Specific Configuration]]
 * AWS S3 Gateway
   * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]
