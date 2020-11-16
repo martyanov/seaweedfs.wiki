@@ -23,6 +23,7 @@ $ weed shell
 {
 
 }
+
 # add a location specific collection setting
 > fs.configure -locationPrefix=/tests/ -collection=special
 {
