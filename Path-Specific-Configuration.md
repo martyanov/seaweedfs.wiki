@@ -67,7 +67,7 @@ Usage of fs.configure:
   -replication string
     	assign writes with this replication
   -ttl string
-    	assign writes with this ttl
+    	assign writes with this TTL
 ```
 
 ## What is NOT included
