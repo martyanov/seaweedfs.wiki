@@ -20,29 +20,36 @@ $ weed shell
 
 # fs.configure will display current filer.conf content
 > fs.configure
+{
 
+}
 # add a location specific collection setting
 > fs.configure -locationPrefix=/tests/ -collection=special
-locations: <
-  location_prefix: "/tests/"
-  collection: "special"
->
+{
+  "locations": [
+    {
+      "locationPrefix": "/tests/",
+      "collection": "special"
+    }
+  ]
+}
 
 # save the above setting
 > fs.configure -locationPrefix=/tests/ -collection=special -apply
-locations: <
-  location_prefix: "/tests/"
-  collection: "special"
->
-> fs.configure
-locations: <
-  location_prefix: "/tests/"
-  collection: "special"
->
+{
+  "locations": [
+    {
+      "locationPrefix": "/tests/",
+      "collection": "special"
+    }
+  ]
+}
 
 # delete the above setting and save to the filer
 > fs.configure -locationPrefix=/tests/ -delete -apply
->
+{
+
+}
 
 # see more options
 > fs.configure -h
