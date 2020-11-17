@@ -1,7 +1,7 @@
 Found this https://github.com/markhpc/hsbench tool which seems easy to use.
 
 
-Here are my results on my laptop. Performances for Write and Read are pretty good. Deletions may needs more tuning.
+Here are my results on my laptop. 
 
 ```
 benchmark$ hsbench -a accesstoken -s secret -z 4K -d 10 -t 10 -b 10 -u http://localhost:8333 -m "cxipgdx" -bp "hsbench-"
