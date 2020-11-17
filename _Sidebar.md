@@ -34,6 +34,7 @@
   * [[AWS CLI with SeaweedFS]]
   * [[s3cmd with SeaweedFS]]
   * [[restic with SeaweedFS]]
+  * [[S3 API Benchmark]]
 * HDFS
   * [[Hadoop Compatible File System]]
   * [[run Spark on SeaweedFS]]
