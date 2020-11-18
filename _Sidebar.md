@@ -66,3 +66,4 @@
   * [[UrBackup with SeaweedFS]]
   * [[Harbor with SeaweedFS]]
   * [[Words from SeaweedFS Users]]
+  * [[External Benchmarks]]
