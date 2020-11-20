@@ -68,7 +68,9 @@ Usage of fs.configure:
   -replication string
     	assign writes with this replication
   -ttl string
-    	assign writes with this TTL
+    	assign writes with this ttl
+  -volumeGrowthCount int
+    	the number of physical volumes to add if no writable volumes
 ```
 
 ## What is NOT included
