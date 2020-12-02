@@ -51,5 +51,5 @@ Follow instructions for installation of Presto:
 ### Configure Presto to support SeaweedFS
 1. Copy the seaweedfs-hadoop2-client-1.5.6.jar to Presto directory,for example:
 ```
-cp seaweedfs-hadoop2-client-1.5.6.jar presto-server-344/plugin/hive-hadoop2
+cp seaweedfs-hadoop2-client-1.5.6.jar /opt/presto-server-344/plugin/hive-hadoop2
 ```
