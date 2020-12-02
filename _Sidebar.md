@@ -40,6 +40,7 @@
   * [[Hadoop Compatible File System]]
   * [[run Spark on SeaweedFS]]
   * [[run HBase on SeaweedFS]]
+  * [[run Presto on SeaweedFS]]
   * [[Hadoop Benchmark]]
 * Async Replication
   * [[Async Replication to another Filer]]
