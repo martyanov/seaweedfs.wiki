@@ -90,7 +90,7 @@ hive.max-partitions-per-scan=1000000
 hive.compression-codec=NONE
 hive.config.resources=/opt/presto-server-347/etc/catalog/core-site.xml
 ```
-4. Modify config.properties 
+4. Modify config.properties  
 The default port of presto is 8080  
 If you want to modify the default port of the Presto service, you can modify /opt/presto-server-347/etc/config.properties  
 Need to modify the ports of http-server.http.port and discovery.uri
