@@ -78,8 +78,7 @@ modify /opt/presto-server-347/etc/catalog/core-site.xml to support SeaweedFS, 30
 </configuration>
 
 ```
-3. Modify hive.properties
-
+3. Modify hive.properties  
 hive.metastore.uri is the service address of the previously deployed Hive Metastore  
 hive.config.resources points to the core-site.xml above
 ```
