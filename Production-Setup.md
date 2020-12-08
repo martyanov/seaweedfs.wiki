@@ -50,9 +50,9 @@ OK. Your CTO just wants multiple masters. To do so, see [[Failover Master Server
 Assuming your machine has a directory: `/data/seaweedfs`. Run these on 3 machines with ip addresses as ip1, ip2, ip3.
 
 ```
-weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333
-weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333
-weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333
+weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333 -ip=ip1
+weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333 -ip=ip2
+weed master -mdir=/data/seaweedfs/master -peers=ip1:9333,ip2:9333,ip3:9333 -ip=ip3
 ```
 
 Additional notes:
