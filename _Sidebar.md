@@ -1,4 +1,5 @@
 * Getting Started
+  * [[Components]]
   * [[Getting Started]]
   * [[Benchmarks]]
   * [[FAQ]]
