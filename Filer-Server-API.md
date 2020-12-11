@@ -3,7 +3,7 @@ You can append to any HTTP API with &pretty=y to see a formatted json output.
 
 ## Filer server
 
-### POST/PUT/Get files
+### POST/PUT/GET files
 ```bash
 # Basic Usage:
 	//create or overwrite the file, the directories /path/to will be automatically created
