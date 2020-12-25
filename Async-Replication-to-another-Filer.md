@@ -1,3 +1,7 @@
+# Deprecated 
+
+This feature is replace by https://github.com/chrislusf/seaweedfs/wiki/Filer-Active-Active-cross-cluster-continuous-synchronization
+
 # Architecture
 
 ![](FilerAsyncReplication.png)
