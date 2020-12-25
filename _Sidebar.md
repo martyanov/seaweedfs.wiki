@@ -39,6 +39,8 @@
   * [[restic with SeaweedFS]]
   * [[S3 API Benchmark]]
   * [[S3 Gateway FAQ]]
+* Machine Learning
+  * [[TensorFlow with SeaweedFS]]
 * HDFS
   * [[Hadoop Compatible File System]]
   * [[run Spark on SeaweedFS]]
