@@ -14,7 +14,7 @@ Each bucket has its own collection. Usually one collection uses 7 volumes, where
 
 Try to keep the volume size low. For example,
 ```
-weed master -volumeSizeLimitMB=64
+weed master -volumeSizeLimitMB=1024
 ```
 
 The other side is to reduce the number of volumes to create. In `weed shell`, you can configure this way:
