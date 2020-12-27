@@ -1,6 +1,6 @@
 # Key-Large-Value Store
 
-Usually key-value stores are limited by the storage capacity. With SeaweedFS, you can get key value store with almost unlimited size, while still maintaining reasonable speed.
+Usually key-value stores are limited by the storage capacity. With SeaweedFS, you can get a key value store with almost unlimited size, while still maintaining reasonable speed.
 
 ## How to do it?
 
