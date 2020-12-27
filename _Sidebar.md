@@ -27,7 +27,7 @@
   * [[Add New Filer Store|Customize Filer Store]]
   * [[Filer Store Replication]]
   * [[Filer Active Active cross cluster continuous synchronization]]
-  * [[Filer Benchmark]]
+  * [[Filer-as-a-Key-Large-Value-Store]]
   * [[FUSE Mount]]
   * [[WebDAV]]
   * [[Filer Change Data Capture]]
