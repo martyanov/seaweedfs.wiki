@@ -177,15 +177,18 @@ curl -H "Accept: application/json" "http://localhost:8888/javascript/?pretty=y&l
 | ---- | -- | -- |
 | limit | how many file to show | 100 |
 | lastFileName | the last file in previous batch | empty |
-| namePattern | match file names by pattern, supporting case-insensitive wildcard characters '*' and '?' | empty |
+| namePattern | match file names, case-insensitive wildcard characters '*' and '?' | empty |
 
-## Supported Name Pattern
+## Supported Name Patterns
+
+The patterns are case-insensitive and support wildcard characters '*' and '?'.
+
 | Pattern | Matches |
 | ---- | -- |
 | * | any file name |
 | *.jpg | abc.jpg, ABC.JPG |
-| *.jp*g | abc.jpg, ABC.JPG, abc.jpeg, abc.JPEG |
-| *.jp?g | abc.jpeg, abc.JPEG |
+| a*.jp*g | abc.jpg, ABC.JPG, abc.jpeg, abc.JPEG |
+| a*.jp?g | abc.jpeg, abc.JPEG |
 
 # Deletion
 
