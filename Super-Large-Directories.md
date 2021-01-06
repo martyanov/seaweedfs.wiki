@@ -69,6 +69,6 @@ superLargeDirectories = [
 
 ```
 
-This is assuming the `/home/user` is a new folder. 
+This is assuming the `/home/user` is an empty folder. 
 
 As you can see, it supports multiple super large directories. However, never change or remove the entries in `superLargeDirectories` or the data will be lost!
