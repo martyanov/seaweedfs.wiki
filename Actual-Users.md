@@ -17,4 +17,4 @@ Add your name here if your company is using SeaweedFS.
 
 * 京东登月平台 (http://geek.csdn.net/news/detail/228285)
 
-* OXYMEN GLOBAL Warehouse Management System (https://oxymen.tech)
+* [OXYMEN GLOBAL Warehouse Management System] (https://oxymen.tech)
