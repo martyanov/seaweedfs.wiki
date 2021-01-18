@@ -30,7 +30,6 @@
   * [[Filer Active Active cross cluster continuous synchronization]]
   * [[Filer as a Key-Large-Value Store]]
   * [[Path Specific Configuration]]
-  * [[Path Specific Configuration]]
   * [[Filer Change Data Capture]]
 * [[FUSE Mount]]
 * [[WebDAV]]
