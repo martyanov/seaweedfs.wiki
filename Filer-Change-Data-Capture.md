@@ -4,7 +4,7 @@ Actually SeaweedFS can give you more!
 
 # Experience it first
 
-You can continuously watch the SeaweedFS meta data changes. Let's also filer with `jq` and see only the new files created:
+You can continuously watch the SeaweedFS meta data changes. Let's also filter with `jq` and see only the new files created:
 ```
 $ weed filer.meta.tail -timeAgo=3h | jq .eventNotification.newEntry
 {
