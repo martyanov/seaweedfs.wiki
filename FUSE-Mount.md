@@ -333,5 +333,6 @@ To reuse the local cache during restart, only one weed mount should run for a lo
 
 To run multiple `weed mount`, you need to set a different local cache directory. E.g., 
 ```
-weed mount -cacheDir=/tmp/cache/mount2
+weed mount -cacheDir=/tmp/cache/mount1 -dir=dir1
+weed mount -cacheDir=/tmp/cache/mount2 -dir=dir2
 ```
