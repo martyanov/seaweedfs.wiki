@@ -64,7 +64,7 @@ In `filer.toml` for Cassandra/Redis, there is an option `superLargeDirectories`.
 [cassandra]
 ...
 superLargeDirectories = [
-  "/home/user",
+  "/home/users",
 ]
 
 ```
