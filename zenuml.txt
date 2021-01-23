@@ -4,7 +4,7 @@ WeedMount.Start{
 }
 fileContent = WeedMount.ReadFile{
   location = WeedFiler.LookupVolumeId{
-    location = Master.LookupVolumeId{}
+    location = CachedLookup{}
   }
   chunks = VolumeServer.ReadChunks(){}
 }
