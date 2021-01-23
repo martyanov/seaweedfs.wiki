@@ -1,20 +1,23 @@
-WeedMount.Start{
-  meta_updates = WeedFiler.PublishSubscribe{
+Mount.Background{
+  meta_updates = Filer.PublishSubscribe{
   }
 }
-fileContent = WeedMount.ReadFile{
-  location = WeedFiler.LookupVolumeId{
+Content = Mount.Read{
+  metadata = LocalMetadata{
+  }
+  location = Filer.LookupVolumeId{
     location = CachedLookup{}
+    location = Master.IfCacheMiss{}
   }
   chunks = VolumeServer.ReadChunks(){}
 }
 
-success = WeedMount.WriteFile{
-  fileIds = WeedFiler.Assign{
+success = Mount.WriteFile{
+  fileIds = Filer.Assign{
     fileIds = Master.Assign{}
   }
   success = VolumeServer.WriteChunks(fileId){}
-  success = WeedFiler.WriteMetaData{
+  success = Filer.WriteMetaData{
     success = FilerStore.SaveMetaData{}
     VolumeServer.PurgeOldChunks{}
   }
@@ -23,11 +26,5 @@ success = WeedMount.WriteFile{
 metadata = Filer.Read(path){
   metadata = FilerStore.Lookup(path)
 }
-volumeServerLocation = WeedMaster.Lookup(volumdId)
 content = VolumeServer.Read(fileId) {
-}
-
-fileContent = WeedMount.ReadFile{
-  metadata = WeedFiler.ReadMetaData{}
-  chunks = VolumeServer.ReadChunks(){}
 }
