@@ -6,6 +6,7 @@ Name | Author | Language
 [SeaweedFS Symfony bundle](https://github.com/micjohnson/weed-php-bundle) | Mic Johnson | PHP
 [PHP client for SeaweedFS](https://github.com/tystuyfzand/seaweedfs-client) | tystuyfzand | PHP
 [Module for kohana](https://github.com/bububa/kohanaphp-weedfs) | Bububa | PHP
+[Laravel](https://github.com/jack-koli/laravel-seaweedfs) | jack-koli | PHP
 [SeaweedFS Node.js client](https://github.com/cruzrr/node-weedfs) | Aaron Blakely | Javascript
 [SeaweedFS Node.js client](https://github.com/atroo/node-weedfs) | atroo | Javascript
 [SeaweedFS Node](https://github.com/playlyfe/seaweedfs-node) | Johny Jose | Javascript
@@ -18,6 +19,7 @@ Name | Author | Language
 [Java SeaweedFS client](https://github.com/zenria/Weed-FS-Java-Client) | Zenria | Java
 [SeaweedFS Client](https://github.com/lokra/seaweedfs-client) | Lokra Studio | Java
 [SeaweedFS Client For Java](https://github.com/Shuyun123/seaweedfs-java-client) | Shuyun123 | Java
+[seaweedfs4j](https://github.com/zhiyoucai/seaweedfs4j) | zhiyoucai | Java
 [Python-weed](https://github.com/darkdarkfruit/python-weed) | Darkdarkfruit | Python
 [Django-weed](https://github.com/ProstoKSI/django-weed) | ProstoKSI | Python
 [Pyweed](https://github.com/utek/pyweed) | Utek | Python
