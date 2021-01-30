@@ -34,8 +34,8 @@ However, if the SeaweedFS cluster is started by Kubernetes or docker-compose and
 the volume servers only knows its own IP addresses inside the cluster, 
 `weed mount` is not able to access the volume servers from outside of the cluster.
 
-`weed mount -outsideContainerClusterMode` option can help here. It will proxy the requests to volume servers via filer.
-So only filer needs to be exposed.
+`weed mount -volumeServerAccess=[direct|publicUrl|filerProxy]` option can help here. You can choose to proxy the requests to volume servers via filer.
+So only filer needs to be exposed. Or you can choose to expose the public URLs of volume servers.
 
 #### Multiple mounts with multiple Filers of a SeaweedFS cluster
 
