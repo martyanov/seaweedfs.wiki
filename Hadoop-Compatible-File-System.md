@@ -96,6 +96,11 @@ Both reads and writes are working fine.
        <name>fs.seaweed.buffer.size</name>
        <value>4194304</value>
     </property>
+    <property>
+       <name>fs.seaweed.volumeServerAccess</name>
+       <!-- [direct|publicUrl|filerProxy] -->
+       <value>direct</value>
+    </property>
 </configuration>
 ```
 * Deploy the SeaweedFS HDFS client jar
