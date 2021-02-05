@@ -8,6 +8,7 @@
   * [[Volume Server API]]
   * [[Filer Server API]]
   * [[Client Libraries]]
+  * [[Official Java Client]]
 * Configuration
   * [[Replication]]
   * [[Store file with a Time To Live]]
