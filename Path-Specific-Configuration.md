@@ -56,12 +56,12 @@ $ weed shell
 # Options
 
 For any path, you can configure
-* Collection
 * Disk type [hdd|ssd]
 * Fsync
+* Volume Growth Count
+* Collection
 * Replication
 * TTL
-* Volume Growth Count
 
 ```
 # see more options
