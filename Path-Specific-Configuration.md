@@ -51,7 +51,19 @@ $ weed shell
 {
 
 }
+```
 
+# Options
+
+For any path, you can configure
+* Collection
+* Disk type [hdd|ssd]
+* Fsync
+* Replication
+* TTL
+* Volume Growth Count
+
+```
 # see more options
 > fs.configure -h
 Usage of fs.configure:
