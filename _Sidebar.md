@@ -66,6 +66,7 @@
   * [[Large File Handling]]
   * [[Optimization]]
   * [[Volume Management]]
+  * [[Tiered Storage]]
   * [[Cloud Tier]]
   * [[Production Setup]]
 * Security
