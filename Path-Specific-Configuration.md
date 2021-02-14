@@ -56,7 +56,7 @@ $ weed shell
 # Options
 
 For any path, you can configure
-* Disk type [hdd|ssd|<tag>]
+* Disk type [hdd|ssd]
 * Fsync
 * Volume Growth Count
 * Collection
@@ -74,7 +74,7 @@ Usage of fs.configure:
   -delete
     	delete the configuration by locationPrefix
   -disk string
-    	[hdd|ssd|<tag>] hard drive or solid state drive or any tag
+    	[hdd|ssd] hard drive or solid state drive
   -fsync
     	fsync for the writes
   -locationPrefix string
