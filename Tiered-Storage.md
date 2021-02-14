@@ -33,7 +33,7 @@ When `volume.balance` or `volume.fix.replication`, the volume disk type would no
 
 `volume.move` in `weed shell` can be used to move across volume servers:
 ```
-volume.move -source <source volume server host:port> -target <target volume server host:port> -volumeId <volume id> -disk [ssd|hdd]
+volume.move -source <source volume server host:port> -target <target volume server host:port> -volumeId <volume id> -disk [hdd|ssd|<tag>]
 ```
 
 For now, if you only want to change the disk type of a volume, and the volume server is not running, you can simply move the volume data from ssd directory to hdd directory, or vice versa.
