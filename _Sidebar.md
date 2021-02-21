@@ -69,6 +69,7 @@
   * [[Tiered Storage]]
   * [[Cloud Tier]]
   * [[Production Setup]]
+  * [[Use Config File for Command Line Options]]
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
