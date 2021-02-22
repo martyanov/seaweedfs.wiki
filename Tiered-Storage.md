@@ -1,5 +1,5 @@
 All read and write operation for volume data is O(1) disk seek. However, there are fast, slow, and remote storages. 
-Since data that are hot, warm, and cold, it would be cost-efficient to move data accordingly.
+Since data that are hot, warm, and cold, it would be cost-efficient to place data accordingly.
 
 # Speed up volume index
 
