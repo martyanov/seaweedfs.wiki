@@ -17,7 +17,7 @@ defaultReplication=001
 
 then refer it as 
 ```
-weed master -conf=master.conf
+weed master -options=master.conf
 ```
 
 Order of precedence of this flag, it is borrowed from https://github.com/namsral/flag with some customized for weed:
