@@ -51,6 +51,7 @@
   * [[Hadoop Benchmark]]
 * Async Replication
   * [[Async Replication to another Filer]]
+  * [[Async Backup]]
   * [[Async Replication to Cloud]]
 * Messaging
   * [[Filer Metadata Events]]
