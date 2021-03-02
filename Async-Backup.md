@@ -11,9 +11,9 @@ Of course, you can also backup to local disks on another machine.
 
 ```
                     Metadata Changes
-        Filer  --------------------------> `weed filer.backup` --> AWS S3
-                                                     |
-                                                     +-----------> GCP
+        Filer  -----------------------> `weed filer.backup` -----> AWS S3
+                            volume data      |       |
+        Volume Servers  ---------------------+       +-----------> GCP
                                                      |
                                                      +-----------> Azure
                                                      |
