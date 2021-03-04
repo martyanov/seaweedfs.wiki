@@ -49,9 +49,10 @@
   * [[run HBase on SeaweedFS]]
   * [[run Presto on SeaweedFS]]
   * [[Hadoop Benchmark]]
-* Async Replication
+* Replication and Backup
   * [[Async Replication to another Filer]]
   * [[Async Backup]]
+  * [[Metadata Backup]]
   * [[Async Replication to Cloud]]
 * Messaging
   * [[Filer Metadata Events]]
