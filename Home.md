@@ -8,3 +8,6 @@ The latest build from github master branch is available here: https://github.com
 
 See the righthand sidebar for the list of topics.
 
+![SeaweedFS Logo](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_Architecture.png)
+
+
