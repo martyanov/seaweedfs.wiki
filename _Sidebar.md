@@ -41,7 +41,7 @@
   * [[restic with SeaweedFS]]
   * [[S3 API Benchmark]]
   * [[S3 Gateway FAQ]]
-* AWS IAM API
+* AWS IAM
   * [[Amazon IAM API]]
 * Machine Learning
   * [[TensorFlow with SeaweedFS]]
