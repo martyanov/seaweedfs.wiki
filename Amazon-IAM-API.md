@@ -17,3 +17,10 @@ To be compatible with Amazon IAM API, a separate "weed iam" command is provided.
 * ListUsers
 * ListAccessKeys
 ```
+
+# Authentication
+
+By default, the access key and secret key to access weed iam is not authenticated. To enable credential based access, create an admin credentials to the example below
+```
+echo 's3.configure -access_key some_access_key1 -secret_key some_secret_key1 -user iam -actions Admin -apply' | weed shell
+```
