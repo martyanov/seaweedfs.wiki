@@ -43,6 +43,7 @@
   * [[S3 Gateway FAQ]]
 * AWS IAM
   * [[Amazon IAM API]]
+  * [[AWS IAM CLI]]
 * Machine Learning
   * [[TensorFlow with SeaweedFS]]
 * HDFS
