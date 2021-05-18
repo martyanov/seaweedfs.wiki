@@ -12,13 +12,13 @@ $ mvn install
 ```
 
 Maven
-
+```
 <dependency>
   <groupId>com.github.chrislusf</groupId>
   <artifactId>seaweedfs-client</artifactId>
   <version>1.6.4</version>
 </dependency>
-
+```
 Or you can download the latest version from MavenCentral
 
 https://mvnrepository.com/artifact/com.github.chrislusf/seaweedfs-client
