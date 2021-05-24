@@ -9,6 +9,7 @@ The Filer Store persists all file metadata and directory information.
 | leveldb2     | O(logN)| unlimited | Local, Very Fast               | | Yes| | Similar to leveldb, part of the lookup key is 128bit MD5 instead of the long full file path |
 | leveldb3     | O(logN)| unlimited | Local, Very Fast               | | Yes| Yes| Similar to leveldb2, separate leveldb instance for each bucket |
 | RocksDB      | O(logN)| unlimited | Local, Very Fast               | | Native| | Default, fairly scalable |
+| Sqlite       | O(logN)| unlimited | Local, Very Fast               |Atomic| Yes | Yes | Default, fairly scalable, Stream backup |
 | Mongodb      | O(logN)| unlimited | Local or Distributed, Fast     | | Yes| | Easy to manage |
 | Redis        | O(1)   | limited   | Local or Distributed, Fastest  ||Native| | one directory's sub file names are stored in one key~value entry |
 | Cassandra    | O(logN)| unlimited | Local or Distributed, Very Fast||Native| |                |
