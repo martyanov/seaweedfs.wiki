@@ -9,6 +9,9 @@ Of course, you can also backup to local disks on another machine.
 
 # Architecture
 
+![SeaweedFS Architecture](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_Filer_Backup.png)
+
+
 ```
                     Metadata Changes
         Filer  -----------------------> `weed filer.backup` -----> AWS S3
