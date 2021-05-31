@@ -3,5 +3,5 @@
 Here is the white paper for [SeaweedFS Architecture.pdf](SeaweedFS_Architecture.pdf)
 
 
-![SeaweedFS Logo](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_Architecture.png)
+![SeaweedFS Architecture](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_Architecture.png)
 
