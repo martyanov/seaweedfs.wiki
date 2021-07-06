@@ -12,6 +12,7 @@ Name | Author | Language
 [SeaweedFS Node](https://github.com/playlyfe/seaweedfs-node) | Johny Jose | Javascript
 [jude-seaweedfs](https://www.npmjs.com/package/jude-seaweedfs) | Roberto Sales |  Javascript
 [@trubavuong/seaweedfs](https://www.npmjs.com/package/@trubavuong/seaweedfs) | Vuong Tru |  Javascript
+[@trubavuong/fastify-seaweedfs](https://www.npmjs.com/package/@trubavuong/fastify-seaweedfs) | Vuong Tru |  Javascript
 [seaweedfs client pluggin for egg.js](https://github.com/aliwalker/egg-seaweed-client) | aliwalker | Javascript
 [Weedo](https://github.com/ginuerzh/weedo) | Ginuerzh |  Go
 [goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
