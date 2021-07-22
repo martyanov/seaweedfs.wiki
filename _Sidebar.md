@@ -83,3 +83,4 @@
   * [[Harbor with SeaweedFS]]
   * [[Words from SeaweedFS Users]]
   * [[Independent Benchmarks]]
+  * [[Independent Comparisons]]
