@@ -34,6 +34,11 @@
   * [[Filer Change Data Capture]]
 * [[FUSE Mount]]
 * [[WebDAV]]
+* Remote Storage
+  * [[Remote Storage Architecture]]
+  * [[Configure Remote Storage]]
+  * [[Mount Remote Storage]]
+  * [[Cache Remote Storage]]
 * AWS S3 Gateway
   * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]
