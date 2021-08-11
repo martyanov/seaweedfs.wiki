@@ -15,6 +15,7 @@ But after really using cloud storage, many users will find:
 
 SeaweedFS can be good because:
 
+* Freedom to read your own data! Any times that you want!
 * Freedom to develop new features with a fixed budget.
 * Faster high-capacity storage hardware is also getting cheaper.
 * Local access latency.
