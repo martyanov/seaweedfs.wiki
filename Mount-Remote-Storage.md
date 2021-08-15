@@ -32,7 +32,7 @@ With `remote.mount`, you can mount one bucket or any directory in the bucket.
 
 ## Cache Metadata
 
-This `remote.mount` operation will pull down all metadata from the remote storage. 
+This `remote.mount` will also pull down all metadata from the remote storage. 
 
 Later, any metadata operations will be fast to just read local metadata.
 
