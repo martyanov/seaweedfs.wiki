@@ -34,8 +34,9 @@
   * [[Filer Change Data Capture]]
 * [[FUSE Mount]]
 * [[WebDAV]]
-* Remote Storage
-  * [[Remote Storage Architecture]]
+* Cloud Cache
+  * [[Cloud Cache Benefits]]
+  * [[Cloud Cache Architecture]]
   * [[Configure Remote Storage]]
   * [[Mount Remote Storage]]
   * [[Cache Remote Storage]]
