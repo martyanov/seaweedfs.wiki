@@ -6,7 +6,7 @@ Here is the white paper for [SeaweedFS Architecture.pdf](SeaweedFS_Architecture.
 
 # Access Cloud Data Faster & Cheaper!
 
-Cache your cloud data with [[Remote Storage|Remote Storage Architecture]]. 
+Cache your cloud data with [[SeaweedFS Cloud Cache|Cloud Cache Architecture]]. 
 
 Read and write with local network speed. Asynchronously write back changes to the cloud. 
 
