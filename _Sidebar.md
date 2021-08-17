@@ -85,6 +85,7 @@
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
+  * [[Run Blob Storage on Public Internet]]
 * Misc Use Case Examples
   * [[UrBackup with SeaweedFS]]
   * [[Harbor with SeaweedFS]]
