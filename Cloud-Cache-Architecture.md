@@ -51,6 +51,7 @@ If not starting `weed filer.remote.sync`, the data changes will not be propagate
 
 # Continue to read
   * [[Cloud Cache Benefits]]
+  * [[Cloud Cache Quick Setup]]
   * [[Configure Remote Storage]]
   * [[Mount Remote Storage]]
   * [[Cache Remote Storage]]
