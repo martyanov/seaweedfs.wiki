@@ -1,0 +1,1 @@
+To run `weed master` and `weed volume` servers on public internet, here are example instructions.
