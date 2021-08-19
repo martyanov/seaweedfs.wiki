@@ -53,7 +53,8 @@ However, how to make SeaweedFS work with data already on cloud?
 
 * It is not a proxy. Proxy is not ideal for low-latency read or write operations.
 * Its cache size is not limited. With unlimited size, all file content can be localized. So the read can be fast even on the first attempt, without worrying cached items are evicted due to capacity.
-* Its cache is not write-through. 
+* Its cache is not write-through. Local changes are asynchronously write back to the cloud within seconds.
+* It does not change file storage layout in the cloud storage. Other tools can access the files on the cloud storage as usual.
 * It does not need to link to the original data source. After caching all the file content, you can choose to detach from the remote storage.
 
 # Why SeaweedFS Cloud Cache?
