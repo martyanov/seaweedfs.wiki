@@ -8,7 +8,8 @@ Here is the white paper for [SeaweedFS Architecture.pdf](SeaweedFS_Architecture.
 
 Cache your cloud data with [[SeaweedFS Cloud Cache|Cloud Cache Architecture]], to minimize access cost and latency.
 
-Read and write with local network speed. Asynchronously write back changes to the cloud. 
+* Read and write with local network speed. 
+* Asynchronously propagate local updates to the cloud storage.
 
 Works well with existing cloud files and cloud ecosystems.
 
