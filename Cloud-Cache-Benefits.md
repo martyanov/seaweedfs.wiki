@@ -69,6 +69,7 @@ SeaweedFS Cloud Cache has these unique characteristics:
   * Tiered storages with NVME/SSD/HDD.
 * Easy to manage
   * With unlimited capacity, no complicated caching strategy. Data can be fast on first read.
+  * No unexpected cache evictions.
   * Can explicitly cache or uncache files by folder, name pattern, size, age, etc.
 * Flexible
   * Mounted folders can become normal folders. Just stop writing back to the cloud.
