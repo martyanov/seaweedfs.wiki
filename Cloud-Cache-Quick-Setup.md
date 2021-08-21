@@ -1,5 +1,5 @@
 To users not familiar with SeaweedFS, there seems many things to learn.
-But for SeaweedFS Cloud Cache, the setup is easy.
+But for SeaweedFS Cloud Drive, the setup is easy.
 
 # Setup a simple SeaweedFS cluster
 

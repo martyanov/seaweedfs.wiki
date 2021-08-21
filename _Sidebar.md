@@ -34,13 +34,13 @@
   * [[Filer Change Data Capture]]
 * [[FUSE Mount]]
 * [[WebDAV]]
-* Cloud Cache
-  * [[Cloud Cache Benefits]]
-  * [[Cloud Cache Architecture]]
+* Cloud Drive
+  * [[Cloud Drive Benefits]]
+  * [[Cloud Drive Architecture]]
   * [[Configure Remote Storage]]
   * [[Mount Remote Storage]]
   * [[Cache Remote Storage]]
-  * [[Cloud Cache Quick Setup]]
+  * [[Cloud Drive Quick Setup]]
 * AWS S3 Gateway
   * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]

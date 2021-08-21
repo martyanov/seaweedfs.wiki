@@ -1,8 +1,8 @@
 # Introduction
 
-For normal computers, Google or Dropbox drive can be mounted as a network folder. The remote files are cached to local disks and automatically synchronized with the cloud. So it is fast to access. Similarly, SeaweedFS Cloud Cache can mount cloud storage as a special folder to the local cluster. The cloud files can be cached to the local cluster and automatically synchronized with the cloud.
+For normal computers, Google or Dropbox drive can be mounted as a network folder. The remote files are cached to local disks and automatically synchronized with the cloud. So it is fast to access. Similarly, SeaweedFS Cloud Drive can mount cloud storage as a special folder to the local cluster. The cloud files can be cached to the local cluster and automatically synchronized with the cloud.
 
-|    | SeaweedFS Cloud Cache | Google / Dropbox Drive |
+|    | SeaweedFS Cloud Drive | Google / Dropbox Drive |
 | -- | -- | -- |
 | Cache To        | Local Cluster | Local Disk |
 | Speed        | Fast | Fast |
@@ -11,11 +11,11 @@ For normal computers, Google or Dropbox drive can be mounted as a network folder
 | Management  | Selectively Cache/Uncache | N/A |
 
 
-# SeaweedFS Cloud Cache
+# SeaweedFS Cloud Drive
 
 With this feature, SeaweedFS can cache data that is on cloud. It can cache both metadata and file content. Given SeaweedFS unlimited scalability, the cache size is actually unlimited. Any local changes can be write back to the cloud asynchronously.
 
-![SeaweedFS Cloud Cache](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_RemoteMount.png)
+![SeaweedFS Cloud Drive](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_RemoteMount.png)
 
 ```
   [HDFS|Mount|HTTP|S3|WebDAV] <== Filer(metadata cache) <== Volume Servers (data cache) <== Cloud
@@ -63,8 +63,8 @@ If not starting `weed filer.remote.sync`, the data changes will not be propagate
 
 
 # Continue to read
-  * [[Cloud Cache Benefits]]
-  * [[Cloud Cache Quick Setup]]
+  * [[Cloud Drive Benefits]]
+  * [[Cloud Drive Quick Setup]]
   * [[Configure Remote Storage]]
   * [[Mount Remote Storage]]
   * [[Cache Remote Storage]]
