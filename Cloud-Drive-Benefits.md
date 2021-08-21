@@ -15,8 +15,8 @@ Nowadays, the industrial trend is to go to cloud storage, since "everybody is do
 SeaweedFS can be good because:
 
 * Freedom to read your own data! Any times that you want!
-* Freedom to develop new features with a fixed budget.
-* Faster high-capacity storage hardware is also getting cheaper.
+* Freedom to develop new features with fixed cost.
+* Free to use faster high-capacity storage hardware.
 * Local access latency.
 * Avoid noisy neighbor problem.
 * Cross data center replication gives high data redundancy and availability.
