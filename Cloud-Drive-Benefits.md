@@ -61,6 +61,8 @@ However, how to make SeaweedFS work with data already on cloud?
 There are other products also cache S3 data. What makes SeaweedFS Cloud Drive better?
 
 SeaweedFS Cloud Drive has these unique characteristics:
+* No change to existing workflow
+  * No directory or file format changes on cloud storage.
 * Scalable Capacity
   * Easy to add more capacity.
   * Disaggregated storage.
