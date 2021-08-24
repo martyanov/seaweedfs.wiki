@@ -6,7 +6,7 @@ Here is the white paper for [SeaweedFS Architecture.pdf](SeaweedFS_Architecture.
 
 # Make Cloud Storage Cheaper and Faster!
 
-To minimize cost and latency, you can mount your cloud storage to a SeaweedFS local cluster with [[SeaweedFS Cloud Drive|Cloud Drive Architecture]].
+To reduce API cost and transmission cost, and minimize read-write latency, you can mount your cloud storage to a SeaweedFS local cluster with [[SeaweedFS Cloud Drive|Cloud Drive Architecture]].
 
 * Read and write with local network speed. 
 * Asynchronously propagate local updates to the cloud storage.
