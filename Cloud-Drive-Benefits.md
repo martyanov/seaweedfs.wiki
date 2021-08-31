@@ -29,12 +29,14 @@ However, how to make SeaweedFS work with data already on cloud?
 
 # Benefits
 
+* Minimum Transfer cost.
+  * Download existing data only once.
+  * Updates are uploaded for free.
 * Cached Locally
   * Fast metadata operations.
   * Fast read and write at local network latency and throughput.
   * Fast and cheaper hardware.
   * Avoid noisy neighbors.
-  * Minimum cost. Download data once.
 * Scalable Capacity
   * Just cache everything.
   * No cache churn.
