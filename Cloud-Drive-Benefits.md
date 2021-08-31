@@ -29,7 +29,7 @@ However, how to make SeaweedFS work with data already on cloud?
 
 # Benefits
 
-* Minimum Transfer cost
+* Minimum Transfer Cost
   * Download existing data only once.
   * Updates are uploaded for free.
 * Cached Locally
