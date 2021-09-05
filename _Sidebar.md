@@ -41,6 +41,7 @@
   * [[Mount Remote Storage]]
   * [[Cache Remote Storage]]
   * [[Cloud Drive Quick Setup]]
+  * [[Gateway to Remote Object Storage]]
 * AWS S3 Gateway
   * [[Amazon S3 API]]
   * [[AWS CLI with SeaweedFS]]
