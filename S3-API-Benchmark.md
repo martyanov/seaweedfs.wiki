@@ -6,6 +6,7 @@ Warp is a more complete test suite. It needs identity access management. So you 
 Here is the results from my local laptop written to an external SSD via USB 3.1:
 
 ```
+$ warp mixed --host localhost:8333 --access-key some_access_key1 --secret-key some_secret_key1 --duration=1m --obj.size 1024B --concurrent 4
 warp: Benchmark data written to "warp-mixed-2021-07-20[010604]-28pi.csv.zst"
 Mixed operations.
 Operation: DELETE, 10%, Concurrency: 4, Duration: 59s.
