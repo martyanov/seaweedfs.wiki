@@ -1,6 +1,10 @@
 Seaweed Cloud Monitoring is a service provided by seaweedfs.com. It is an attempt to help SeaweedFS to grow organically. 
 
-Currently it has very basic features and all in beta. Later it can charge fees.
+Currently it has very basic features and all in beta. Later it may charge fees to access it.
+
+Existing features:
+* Near real time directory size usage.
+* Set quota for any directory.
 
 # Start Seaweed Agent
 
