@@ -48,7 +48,7 @@
   * [[s3cmd with SeaweedFS]]
   * [[restic with SeaweedFS]]
   * [[S3 API Benchmark]]
-  * [[S3 Gateway FAQ]]
+  * [[S3 API FAQ]]
 * AWS IAM
   * [[Amazon IAM API]]
   * [[AWS IAM CLI]]
