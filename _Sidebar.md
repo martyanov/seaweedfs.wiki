@@ -82,6 +82,7 @@
   * [[Tiered Storage]]
   * [[Cloud Tier]]
   * [[Production Setup]]
+  * [[Cloud Monitoring]]
   * [[Use Config File for Command Line Options]]
 * Security
   * [[Security Overview]]
