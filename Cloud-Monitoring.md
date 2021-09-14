@@ -15,6 +15,8 @@ docker run -e SEAWEED_PASSWORD=your_password -ti chrislusf/seaweed_agent swagent
 
 ```
 
+The Seaweed Agent is still constantly evolving. So better always use the latest version.
+
 # Get Cloud Monitoring URL
 
 The container instance should have similar output, which you can find the Cloud Monitoring URL:
