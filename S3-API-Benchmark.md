@@ -1,6 +1,6 @@
 # Test setup
 
-Here are some tests on one single computer. However, if you need more performance, you can add `filer` and `s3` to linearly increase performance.
+Here are some tests on one single computer. However, if you need more performance, you can add `filer` and `s3` to linearly increase total throughput.
 
 # Test with Warp
 https://github.com/minio/warp
