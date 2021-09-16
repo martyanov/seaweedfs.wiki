@@ -8,9 +8,9 @@ However,
 
 How to synchronize them automatically?
 
-# Design
+# Design of Gateway to Remote Object Store
 
-The `weed filer.remote.sync -createBucketAt=cloud1` process does these jobs:
+The `weed filer.remote.gateway -createBucketAt=cloud1` process does these jobs:
 * Local new buckets will be automatically mounted to the remote storage specified in `-createBucketAt`
 * Local deleted buckets will be automatically deleted in its remote storage.
 * All local changes under `/buckets` are uploaded to its remote storage.
@@ -28,7 +28,7 @@ If there are some existing buckets, run this to mount all of them as local bucke
 
 ## 2. Upload local changes in `/buckets`
 
-Start a `weed filer.remote.sync` and let it run continuously.
+Start a `weed filer.remote.gateway` and let it run continuously.
 
 If new buckets are created locally, this will also automatically create new buckets in the specified remote storage.
 
@@ -43,7 +43,7 @@ synchronize /buckets, default new bucket creation in cloud1 ...
 In some cloud storage vendor, the bucket names need to be unique. To address this, run it with `-createBucketWithRandomSuffix` option.
 It will create buckets with name as `localBucketName-xxxx`, appending a random number as the suffix.
 ```
-$ weed filer.remote.sync -createBucketAt=cloud1 -createBucketWithRandomSuffix
+$ weed filer.remote.gateway -createBucketAt=cloud1 -createBucketWithRandomSuffix
 ```
 
 
