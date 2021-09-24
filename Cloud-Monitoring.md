@@ -3,7 +3,7 @@ Seaweed Cloud Monitoring is a service provided by seaweedfs.com. It is an attemp
 Currently it has very basic features and all in beta. Later it may charge fees to access it.
 
 Existing features:
-* Near real time directory size usage.
+* Near real time directory statistics on disk usage, file count and directory count.
 * Set quota for any directory.
 
 ![](CloudMonitoring.png)
