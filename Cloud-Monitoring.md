@@ -6,6 +6,8 @@ Existing features:
 * Near real time directory size usage.
 * Set quota for any directory.
 
+![](CloudMonitoring.png)
+
 # Start Seaweed Agent
 
 To try it out, run these with docker. It should print out a URL which you can visit.
