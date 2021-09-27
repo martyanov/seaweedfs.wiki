@@ -21,7 +21,7 @@ Currently it has very basic features and all in beta.
 Existing features:
 * Near real time directory statistics on disk usage, file count and directory count.
 * Set quota for any directory.
-* Automatically delete empty folders in any buckets under `/buckets`.
+* Automatically delete empty folders in buckets (under `/buckets`), to be more compatible with AWS S3 object store.
 
 ![](CloudMonitoring.png)
 
