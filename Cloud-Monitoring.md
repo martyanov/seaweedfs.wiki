@@ -1,4 +1,6 @@
-Seaweed Cloud Monitoring is a service provided by seaweedfs.com. It is an attempt to help SeaweedFS to grow organically, to iterate faster without constant upgrading, and help SeaweedFS admin to better manage the clusters.
+Seaweed Cloud Monitoring is a service provided by seaweedfs.com. It is an attempt to help SeaweedFS to grow organically, 
+* Iterate faster without upgrading the whole cluster.
+* Help SeaweedFS admin to manage the clusters via internet.
 
 # Architecture
 
