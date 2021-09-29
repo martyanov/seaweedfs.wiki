@@ -60,6 +60,7 @@
   * [[run HBase on SeaweedFS]]
   * [[run Presto on SeaweedFS]]
   * [[Hadoop Benchmark]]
+  * [[HDFS via S3 connector]]
 * Replication and Backup
   * [[Async Replication to another Filer]]
   * [[Async Backup]]
