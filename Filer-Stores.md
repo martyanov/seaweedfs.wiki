@@ -12,7 +12,6 @@ The Filer Store persists all file metadata and directory information.
 | Sqlite       | O(logN)| unlimited | Local, Very Fast               |Atomic| Yes | Yes | Default, fairly scalable, Stream backup |
 | Mongodb      | O(logN)| unlimited | Local or Distributed, Fast     | | Yes| | Easy to manage |
 | Redis2       | O(1)   | limited   | Local or Distributed, Fastest  ||Native| | one directory's children are stored in one key~value entry |
-| Redis3       | O(1)   | unlimited | Local or Distributed, Fastest  ||Native| | one directory's children are stored in one list |
 | Cassandra    | O(logN)| unlimited | Local or Distributed, Very Fast||Native| |                |
 | MySql        | O(logN)| unlimited | Local or Distributed, Fast     |Atomic| Yes| | Easy to manage |
 | MySql2       | O(logN)| unlimited | Local or Distributed, Fast    |Atomic| Yes| Yes| Easy to manage |
