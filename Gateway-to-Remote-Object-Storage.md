@@ -16,7 +16,7 @@ The `weed filer.remote.gateway -createBucketAt=cloud1` process can mirror local 
 
 * Local new buckets will be automatically mounted to the remote storage specified in `-createBucketAt`
 * Local deleted buckets will be automatically deleted in its remote storage.
-* All local changes under `/buckets` are uploaded to its remote storage.
+* All local changes under the mounted buckets are uploaded to its remote storage.
 
 # Setup Steps
 
