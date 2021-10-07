@@ -10,6 +10,8 @@ How to synchronize them automatically?
 
 # Design of Gateway to Remote Object Store
 
+![SeaweedFS Gateway to RemoteObjectStorage](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_Gateway_RemoteObjectStore.png)
+
 The `weed filer.remote.gateway -createBucketAt=cloud1` process can mirror local changes to remote object storage, i.e.:
 
 * Local new buckets will be automatically mounted to the remote storage specified in `-createBucketAt`
