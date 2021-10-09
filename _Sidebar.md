@@ -22,7 +22,7 @@
   * [[Filer Commands and Operations]]
 * [[Filer Stores]]
   * [[Filer Cassandra Setup]]
-  * [[Super Large Directories]]
+  * [[Filer Redis Setup]]
   * [[Super Large Directories]]
   * [[Path-Specific Filer Store]]
 * Advanced Filer Configurations
