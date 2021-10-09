@@ -17,13 +17,14 @@
 * Filer
   * [[Filer Setup]]
   * [[Directories and Files]]
-    * [[Filer Cassandra Setup]]
-    * [[Filer Stores]]
-    * [[Super Large Directories]]
-    * [[Path-Specific Filer Store]]
   * [[Data Structure for Large Files]]
   * [[Filer Data Encryption]]
   * [[Filer Commands and Operations]]
+* [[Filer Stores]]
+  * [[Filer Cassandra Setup]]
+  * [[Super Large Directories]]
+  * [[Super Large Directories]]
+  * [[Path-Specific Filer Store]]
 * Advanced Filer Configurations
   * [[Migrate to Filer Store]]
   * [[Add New Filer Store|Customize Filer Store]]
