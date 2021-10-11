@@ -27,6 +27,7 @@ Name | Author | Language
 [Pyweed](https://github.com/utek/pyweed) | Utek | Python
 [Scala SeaweedFS client](https://github.com/chiradip/WeedFsScalaClient) | Chiradip | Scala
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
+[SeaweedFs.NET](https://github.com/piechpatrick/SeaweedFs.Client) | piechpatrick |  C#
 [seaweedfs client](https://github.com/TheCageMan/seaweedfs-client) | TheCageMan |  C#
 [C# client library for the SeaweedFS](https://github.com/TerabyteX/WeedCSharpClient) | TerabyteX |  C#
 [Erlang SeaweedFS Client](https://github.com/Neurotec/seaweedfs.erl) | Neurotec | Erlang
