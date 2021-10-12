@@ -3,7 +3,7 @@
 The [[Mount Remote Storage]] feature can mount one folder in a remote object store bucket. 
 
 However, 
-* You may have multiple buckets in one cloud storage. 
+* You may have multiple buckets in one or more cloud storages. 
 * You may want to create new buckets or remove old buckets. 
 
 How to synchronize them automatically?
