@@ -85,7 +85,7 @@
   * [[Cloud Tier]]
   * [[Production Setup]]
   * [[Cloud Monitoring]]
-  * [[Use Config File for Command Line Options]]
+  * [[Load Command Line Options from a file]]
 * Security
   * [[Security Overview]]
   * [[Security Configuration]]
