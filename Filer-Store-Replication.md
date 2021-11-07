@@ -8,7 +8,7 @@ How is it possible?
 
 # Automatic Peer Discovery
 
-When a filer starts up, it will report itself to the master. So the master knows all the filers. It will keep each filer updated about its peers (Since version 2.77).
+When a filer starts up, it will report itself to the master. So the master knows all the filers. It will keep each filer updated about its peers (since version 2.77).
 
 # Metadata synchronization
 
