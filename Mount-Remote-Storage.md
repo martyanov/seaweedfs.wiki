@@ -16,7 +16,7 @@ Usage of remote.mount:
   remote.mount	# mount remote storage and pull its metadata
 
 	# assume a remote storage is configured to name "s3_1"
-	remote.configure -name=cloud1 -type=s3 -access_key=xyz -secret_key=yyy
+	remote.configure -name=cloud1 -type=s3 -s3.access_key=xyz -s3.secret_key=yyy
 
 	# mount and pull one bucket
 	remote.mount -dir=/xxx -remote=cloud1/bucket

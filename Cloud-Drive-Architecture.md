@@ -39,7 +39,7 @@ There are no directory or file format changes to existing data on the cloud. So 
 The remote storage, e.g., AWS S3, can be [[configured|Configure Remote Storage]] and [[mounted|Mount Remote Storage]] directly to an empty folder in SeaweedFS.
 ```
 # in "weed shell"
-> remote.configure -name=cloud1 -type=s3 -access_key=xyz -secret_key=yyy
+> remote.configure -name=cloud1 -type=s3 -s3.access_key=xyz -s3.secret_key=yyy
 > remote.mount -dir=/path/to/xxx -remote=cloud1/bucket
 ```
 
