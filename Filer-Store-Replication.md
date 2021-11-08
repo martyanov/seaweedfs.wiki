@@ -69,6 +69,8 @@ filer1(leveldb) <-> filer2(rocksdb)
 filer1(mysql) <-> filer2(mysql)
 ```
 
+# Topologies Not Working!
+
 * Two filers with a shared store and an embedded store are NOT fine.
 
 This is because the `filer2` here will not attempt to persist `filer1` metadata updates to its mysql store.
