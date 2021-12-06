@@ -26,7 +26,7 @@ Then get the seaweedfs hadoop client jar.
 
 ```
 cd share/hadoop/common/lib/
-wget https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop2-client/1.7.0/seaweedfs-hadoop2-client-1.7.0.jar
+wget https://oss.sonatype.org/service/local/repositories/releases/content/com/github/chrislusf/seaweedfs-hadoop2-client/2.81/seaweedfs-hadoop2-client-2.81.jar
 ```
 
 # TestDFSIO Benchmark
@@ -142,4 +142,3 @@ As for `join`, every DataFrame join with itself on one column. Following is the 
 | Stddev  | 0.934  | 1.381  |
 | Min     | 24.006 | 22.275 |
 | Max     | 30.991 | 30.279 |
-
