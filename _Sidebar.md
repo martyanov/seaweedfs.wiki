@@ -34,6 +34,7 @@
   * [[Path Specific Configuration]]
   * [[Filer Change Data Capture]]
 * [[FUSE Mount]]
+  * [[FIO benchmark]]
 * [[WebDAV]]
 * Cloud Drive
   * [[Cloud Drive Benefits]]
