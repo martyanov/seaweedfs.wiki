@@ -2,7 +2,7 @@
 
 Here is the result of using tool [fio](https://github.com/axboe/fio). 
 * The server and mount are restarted before each run.
-* Mount disabled the local cache: `weed mount -dir=xx -cacheCapacityMB=0`
+* Mount disabled the local cache: `weed mount -dir=xx`
 
 # Prepare A file
 
