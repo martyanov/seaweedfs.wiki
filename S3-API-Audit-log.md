@@ -8,7 +8,7 @@
     "fluent_port": 24224,
     "fluent_host": "127.0.0.1",
     "fluent_network": "tcp",
-    "timeout": 3,
+    "timeout": 3000,
     "write_timeout": 0,
     "buffer_limit": 8192,
     "retry_wait": 500,
