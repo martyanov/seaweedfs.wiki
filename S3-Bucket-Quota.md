@@ -1,4 +1,14 @@
-The bucket quota management is implemented by admin scripts in `weed shell`.
+# How it works
+
+There are two aspects of quota management: "quota configuration" and "quota enforcement".
+
+"Quota Configuration" is done in by admin scripts in `weed shell`, where you can set/remove/enable/disable bucket quota.
+
+"Quota Enforcement" is actually also one admin script, which you can run it regularly by adding it to `master.toml`. It will check whether one bucket is over the limit or not, and configure the bucket to be read only or not.
+
+The bucket read only attribute is checked when filer process write requests. If the bucket is read only, the creation and update requests on this bucket will be denied, except deletion.
+
+# Quota Configuration and Enforcement
 
 **1. View current bucket usage**
 
@@ -21,6 +31,7 @@ updated quota for bucket b1
   b2	size:468432	file:6
   b3	size:10280	file:3
 ```
+
 
 **3. Enforce the quota, and found it should be set to read only.**
 
