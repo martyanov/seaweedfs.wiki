@@ -51,6 +51,7 @@
   * [[restic with SeaweedFS]]
   * [[S3 API Benchmark]]
   * [[S3 API FAQ]]
+  * [[S3 Bucket Quota]]
   * [[S3 API Audit log]]
 * AWS IAM
   * [[Amazon IAM API]]
