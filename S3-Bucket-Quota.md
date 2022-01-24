@@ -17,7 +17,7 @@ The bucket's "readOnly" flag is checked when the filer processes write requests.
 
 **1. View current bucket usage**
 
-Here there are 3 example buckets created. Each bucket size and file count are listed. The bucket size is the actual disk space used, including replicated copies.
+Here there are 3 example buckets created. The bucket sizes and file counts are listed. The bucket size is the actual disk space used, including replicated copies.
 
 ```
 > s3.bucket.list
