@@ -96,7 +96,7 @@ You can use `weed shell` to run `volume.vacuum -garbageThreshold=0.0001` to trig
 $ weed shell
 master: localhost:9333 filer: localhost:8888
 > lock
->  volume.vacuum -h
+> volume.vacuum -h
 Usage of volume.vacuum:
   -garbageThreshold float
     	vacuum when garbage is more than this limit (default 0.3)
