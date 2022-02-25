@@ -86,7 +86,6 @@
   * [[Run Blob Storage on Public Internet]]
 * Misc Use Case Examples
   * [[UrBackup with SeaweedFS]]
-  * [[Docker Image Registry with SeaweedFS]]
   * [[Words from SeaweedFS Users]]
   * [[Independent Benchmarks]]
   
