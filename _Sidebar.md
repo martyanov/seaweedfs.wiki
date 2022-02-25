@@ -56,8 +56,6 @@
 * AWS IAM
   * [[Amazon IAM API]]
   * [[AWS IAM CLI]]
-* Machine Learning
-  * [[TensorFlow with SeaweedFS]]
 * Replication and Backup
   * [[Async Replication to another Filer]]
   * [[Async Backup]]
