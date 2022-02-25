@@ -13,4 +13,3 @@ To reduce API cost and transmission cost, and minimize read-write latency, you c
 * Works well with existing cloud ecosystems.
 
 ![SeaweedFS Remote Storage](https://raw.githubusercontent.com/chrislusf/seaweedfs/master/note/SeaweedFS_RemoteMount.png)
-
