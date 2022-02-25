@@ -58,13 +58,6 @@
   * [[AWS IAM CLI]]
 * Machine Learning
   * [[TensorFlow with SeaweedFS]]
-* HDFS
-  * [[Hadoop Compatible File System]]
-  * [[run Spark on SeaweedFS]]
-  * [[run HBase on SeaweedFS]]
-  * [[run Presto on SeaweedFS]]
-  * [[Hadoop Benchmark]]
-  * [[HDFS via S3 connector]]
 * Replication and Backup
   * [[Async Replication to another Filer]]
   * [[Async Backup]]
