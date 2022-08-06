@@ -33,7 +33,6 @@
   * [[Filer as a Key-Large-Value Store]]
   * [[Path Specific Configuration]]
   * [[Filer Change Data Capture]]
-* [[WebDAV]]
 * Cloud Drive
   * [[Cloud Drive Benefits]]
   * [[Cloud Drive Architecture]]
